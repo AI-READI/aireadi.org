@@ -46,7 +46,7 @@ export default function ContactUs() {
                 <dd className='col-span-7 mt-2 text-lg md:mt-0'>
                   <p className=''>
                     You can access the latest version of controlled AI-READI dataset through the {' '}
-                    <UnderlineLink href='https://fairhub.io/datasets/3/access' className='text-sky-600'>
+                    <UnderlineLink href='https://fairhub.io/datasets/4/access' className='text-sky-600'>
                        FAIRhub access page
                     </UnderlineLink>{' '}.
 
@@ -63,11 +63,10 @@ export default function ContactUs() {
                 </dt>
                 <dd className='col-span-7 mt-2 text-lg md:mt-0'>
                   <p className=''>
-                    Note that this is an ongoing study and we are releasing data
-                    progressively as it is being collected. The current version
-                    (v3.0.0) includes data from approximately 2,280 participants.
-                    The final release, anticipated in 2026, is expected to include
-                    approximately 4,000 participants in total.
+                    Data were released progressively as they were being collected.
+                    The current version (v4.0.0) is the final release and includes
+                    data from 4,048 participants, collected between July 19, 2023
+                    and June 18, 2026. No further versions are planned.
                   </p>
                 </dd>
               </div>
@@ -101,11 +100,8 @@ export default function ContactUs() {
                 </dt>
                 <dd className='col-span-7 mt-2 text-lg md:mt-0'>
                   <p className=''>
-                    Currently, the dataset does not include EHR data, but this
-                    may be added in future releases. Patient visit summaries are
-                    not planned to be shared. A version of the dataset with PHI
-                    data is under consideration, but details and a release
-                    timeline are not yet available.
+                    Yes, the dataset includes EHR data. Patient visit summaries are
+                    not planned to be shared.
                   </p>
                 </dd>
               </div>
