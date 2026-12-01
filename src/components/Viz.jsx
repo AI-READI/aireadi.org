@@ -66,6 +66,7 @@ const stateKey = (state) =>
 const VizComponent = () => {
   const canvasRef = useRef(null);
   const containerRef = useRef(null);
+  const wrapperRef = useRef(null);
   const simulationRef = useRef(null);
   const targetXRef = useRef({});
   const stateRef = useRef('state-def');
@@ -92,9 +93,12 @@ const VizComponent = () => {
   useEffect(() => {
     let timeout;
     const handleResize = () => {
-      if (!containerRef.current) return;
-      const width = containerRef.current.clientWidth;
-      const height = Math.min(width * 0.6, window.innerHeight * 0.7);
+      if (!wrapperRef.current) return;
+      const width = wrapperRef.current.clientWidth;
+      const height = Math.max(
+        480,
+        Math.min(width * 0.7, window.innerHeight * 0.85),
+      );
       setDimensions((prev) =>
         prev.width === width && prev.height === height
           ? prev
@@ -118,17 +122,43 @@ const VizComponent = () => {
   useEffect(() => {
     const { width, height } = dimensions;
     const canvas = canvasRef.current;
-    canvas.width = width;
-    canvas.height = height;
+
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    canvas.style.width = `${width}px`;
+    canvas.style.height = `${height}px`;
     const context = canvas.getContext('2d');
     const font = `${Math.max(14, width * 0.015)}px Arial`;
+
+    // Top band reserved for the column labels
+    const LABEL_AREA = 90;
+    const PAD = 8;
+    const plotHalfW = width / 2 - PAD;
+    const plotHalfH = (height - LABEL_AREA) / 2 - PAD;
+    const centerY = LABEL_AREA + (height - LABEL_AREA) / 2;
+    let scale = 1;
 
     targetXRef.current = getTargetX(uniqueValues, width);
 
     const ticked = () => {
+      // Zoom out so every column fits inside the canvas
+      let maxX = 1;
+      let maxY = 1;
+      for (let i = 0; i < nodes.length; ++i) {
+        const d = nodes[i];
+        const ax = Math.abs(d.x) + d.age;
+        const ay = Math.abs(d.y) + d.age;
+        if (ax > maxX) maxX = ax;
+        if (ay > maxY) maxY = ay;
+      }
+      const targetScale = Math.min(1, plotHalfW / maxX, plotHalfH / maxY);
+      scale += (targetScale - scale) * 0.15;
+
+      context.setTransform(dpr, 0, 0, dpr, 0, 0);
       context.clearRect(0, 0, width, height);
       context.save();
-      context.translate(width / 2, height / 2);
+      context.translate(width / 2, centerY);
 
       context.font = font;
       context.textAlign = 'center';
@@ -149,22 +179,33 @@ const VizComponent = () => {
           }
         }
 
+        const top = -centerY;
         context.lineWidth = 5;
         context.setLineDash([15, 15]);
         context.beginPath();
         sums.forEach(({ sum, count }) => {
-          const avg = sum / count;
-          context.moveTo(avg, height / 2);
-          context.lineTo(avg, -height / 2 + 100);
+          const avg = (sum / count) * scale;
+          context.moveTo(avg, height - centerY);
+          context.lineTo(avg, top + LABEL_AREA + 10);
         });
         context.stroke();
 
         sums.forEach(({ sum, count }, mk) => {
-          context.fillText(`${mk} (${count})`, sum / count, -height / 2 + 75);
+          context.fillText(
+            `${mk} (${count})`,
+            (sum / count) * scale,
+            top + LABEL_AREA - 15,
+          );
         });
       } else {
-        context.fillText(`(n = ${nodes.length})`, 0, -height / 2 + 75);
+        context.fillText(
+          `(n = ${nodes.length})`,
+          0,
+          -centerY + LABEL_AREA - 15,
+        );
       }
+
+      context.scale(scale, scale);
 
       for (const [fill, bucket] of colorBuckets) {
         context.beginPath();
@@ -183,8 +224,7 @@ const VizComponent = () => {
 
     const simulation = d3
       .forceSimulation(nodes)
-      // alphaTarget 0 lets the simulation actually come to rest and stop ticking
-      .alphaTarget(0)
+      .alphaTarget(0.003)
       .alphaDecay(ALPHA_DECAY)
       .force('y', d3.forceY(0).strength(XY_FORCE))
       .force(
@@ -244,7 +284,7 @@ const VizComponent = () => {
   return (
     <div
       ref={containerRef}
-      className='mx-auto flex max-w-screen-xl flex-col items-center px-8 lg:px-6'
+      className='mx-auto flex max-w-screen-2xl flex-col items-center'
     >
       <ul className='w-full items-center divide-x rounded-lg border border-gray-200 bg-white py-1 px-2 text-sm font-medium text-gray-900 sm:flex'>
         {vizOptions.map((option) => (
@@ -269,7 +309,9 @@ const VizComponent = () => {
         ))}
       </ul>
 
-      <canvas ref={canvasRef} id='viz' className='m-4 w-full p-4' />
+      <div ref={wrapperRef} className='mt-4 w-full'>
+        <canvas ref={canvasRef} id='viz' className='block' />
+      </div>
     </div>
   );
 };
