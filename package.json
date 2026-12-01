@@ -90,11 +90,5 @@
     "tailwindcss": "3.2.2",
     "tailwindcss-debug-screens": "3.0.1",
     "typescript": "6.0.2"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "sharp",
-      "unjs-resolver"
-    ]
   }
 }
