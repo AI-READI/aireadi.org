@@ -1,5 +1,5 @@
 import * as d3 from 'd3';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 
 import VIZ_JSON from '~/data/viz.json';
 
@@ -20,200 +20,226 @@ const vizOptions = [
   { value: 'state-Env', label: 'Env' },
 ];
 
+const XY_FORCE = 0.039;
+const ALPHA_DECAY = 0.01;
+const FORCE_COLLIDE = 0.25;
+
+const FIXED_ORDER = {
+  group: ['Healthy', 'Pre-T2DM', 'Non-insulin T2DM', 'Insulin T2DM'],
+  split: ['train', 'val', 'test'],
+};
+
+// Sorted unique values per key (computed once, independent of size)
+const getUniqueValues = (data) => {
+  const sets = {};
+  data.forEach((item) => {
+    Object.keys(item).forEach((key) => {
+      (sets[key] ??= new Set()).add(item[key]);
+    });
+  });
+  const result = {};
+  Object.keys(sets).forEach((key) => {
+    result[key] = FIXED_ORDER[key] ?? Array.from(sets[key]).sort();
+  });
+  return result;
+};
+
+// x target per category value for the current width
+const getTargetX = (uniqueValues, width) => {
+  const adjustedWidth = width * 0.85;
+  const result = {};
+  Object.keys(uniqueValues).forEach((key) => {
+    const values = uniqueValues[key];
+    const l = values.length;
+    result[key] = {};
+    values.forEach((v, i) => {
+      result[key][v] =
+        (i * adjustedWidth) / l + adjustedWidth / (2 * l) - adjustedWidth / 2;
+    });
+  });
+  return result;
+};
+
+const stateKey = (state) =>
+  state === 'state-def' ? null : state.split('-')[1];
+
 const VizComponent = () => {
   const canvasRef = useRef(null);
   const containerRef = useRef(null);
-  const [dimensions, setDimensions] = useState({ width: 1424, height: 900 });
+  const simulationRef = useRef(null);
+  const targetXRef = useRef({});
+  const stateRef = useRef('state-def');
 
+  const [dimensions, setDimensions] = useState({ width: 1424, height: 900 });
+  const [selectedState, setSelectedState] = useState('state-def');
+
+  const nodes = VIZ_JSON;
+  const uniqueValues = useMemo(() => getUniqueValues(nodes), [nodes]);
+
+  // Pre-bucket nodes by color so each frame does one fill() per color
+  const colorBuckets = useMemo(() => {
+    const color = d3.scaleOrdinal(d3.schemeTableau10);
+    const buckets = new Map();
+    nodes.forEach((d) => {
+      const c = color(d.group);
+      if (!buckets.has(c)) buckets.set(c, []);
+      buckets.get(c).push(d);
+    });
+    return Array.from(buckets.entries());
+  }, [nodes]);
+
+  // Debounced resize
   useEffect(() => {
-    // Resize handler
+    let timeout;
     const handleResize = () => {
-      if (containerRef.current) {
-        const containerWidth = containerRef.current.clientWidth;
-        const newHeight = Math.min(
-          containerWidth * 0.6,
-          window.innerHeight * 0.7,
-        );
-        setDimensions({
-          width: containerWidth,
-          height: newHeight,
-        });
-      }
+      if (!containerRef.current) return;
+      const width = containerRef.current.clientWidth;
+      const height = Math.min(width * 0.6, window.innerHeight * 0.7);
+      setDimensions((prev) =>
+        prev.width === width && prev.height === height
+          ? prev
+          : { width, height },
+      );
+    };
+    const onResize = () => {
+      clearTimeout(timeout);
+      timeout = setTimeout(handleResize, 150);
     };
 
-    // Initial resize
     handleResize();
-
-    // Add resize listener
-    window.addEventListener('resize', handleResize);
-
-    // Cleanup listener
-    return () => window.removeEventListener('resize', handleResize);
+    window.addEventListener('resize', onResize);
+    return () => {
+      clearTimeout(timeout);
+      window.removeEventListener('resize', onResize);
+    };
   }, []);
 
+  // Build the simulation (rebuilt on resize)
   useEffect(() => {
-    const data = VIZ_JSON;
     const { width, height } = dimensions;
+    const canvas = canvasRef.current;
+    canvas.width = width;
+    canvas.height = height;
+    const context = canvas.getContext('2d');
+    const font = `${Math.max(14, width * 0.015)}px Arial`;
 
-    const getSelectedStateId = () => {
-      const selectedRadio = document.querySelector(
-        'input[name="state"]:checked',
-      );
-      return selectedRadio ? selectedRadio.id : null;
-    };
+    targetXRef.current = getTargetX(uniqueValues, width);
 
-    const countUniqueValues = (data) => {
-      const uniqueCounts = {};
+    const ticked = () => {
+      context.clearRect(0, 0, width, height);
+      context.save();
+      context.translate(width / 2, height / 2);
 
-      data.forEach((item) => {
-        Object.keys(item).forEach((key) => {
-          if (!uniqueCounts[key]) {
-            uniqueCounts[key] = new Set();
-          }
-          uniqueCounts[key].add(item[key]);
-        });
-      });
+      context.font = font;
+      context.textAlign = 'center';
+      context.textBaseline = 'bottom';
 
-      const result = {};
-      Object.keys(uniqueCounts).forEach((key) => {
-        result[key] = {};
-        const l = uniqueCounts[key].size;
-        uniqueCounts[key] = Array.from(uniqueCounts[key]).sort();
-        if (key == 'group') {
-          uniqueCounts[key] = [
-            'Healthy',
-            'Pre-T2DM',
-            'Non-insulin T2DM',
-            'Insulin T2DM',
-          ];
-        } else if (key == 'split') {
-          uniqueCounts[key] = ['train', 'val', 'test'];
-        }
-        const adjustedWidth = width * 0.85;
-        for (let i = 0; i < l; i++) {
-          result[key][uniqueCounts[key][i]] =
-            (i * adjustedWidth) / l +
-            adjustedWidth / (2 * l) -
-            adjustedWidth / 2;
-        }
-      });
-
-      return result;
-    };
-
-    (function (nodes = data) {
-      const nodeUniqes = countUniqueValues(nodes);
-
-      const xyforce = 0.039;
-      const alphatarget = 0.001;
-      const alphadecay = 0.01;
-      const forcecollide = 0.25;
-
-      const canvas = canvasRef.current;
-      canvas.width = width;
-      canvas.height = height;
-      const context = canvas.getContext('2d');
-      const color = d3.scaleOrdinal(d3.schemeTableau10);
-
-      const simulation = d3
-        .forceSimulation(nodes)
-        .alphaTarget(alphatarget)
-        .alphaDecay(alphadecay)
-        .force('x', d3.forceX().strength(xyforce))
-        .force('y', d3.forceY().strength(xyforce))
-        .force(
-          'collide',
-          d3
-            .forceCollide()
-            .radius((d) => d.age + 1)
-            .iterations(3)
-            .strength(forcecollide),
-        )
-        .on('tick', ticked);
-
-      const updateTargetPositions = () => {
-        simulation.force(
-          'x',
-          d3
-            .forceX(function (d, _i) {
-              const state = getSelectedStateId();
-              const k = state.split('-')[1];
-              if (state == 'state-def') {
-                return 0;
-              } else {
-                return nodeUniqes[k][d[k]];
-              }
-            })
-            .strength(xyforce),
-        );
-        simulation.force('y', d3.forceY(0).strength(xyforce));
-        simulation.alpha(1).restart();
-      };
-
-      // sourcery skip: avoid-function-declarations-in-blocks
-      function ticked() {
-        context.clearRect(0, 0, width, height);
-        context.save();
-        context.translate(width / 2, height / 2);
-        const state = getSelectedStateId();
-        if (state && state != 'state-def') {
-          const k = state.split('-')[1];
-          let mids = {};
-          for (let i = 0; i < nodes.length; ++i) {
-            const d = nodes[i];
-            if (!(d[k] in mids)) {
-              mids[d[k]] = [];
-            }
-            mids[d[k]].push(d.x);
-          }
-          Object.keys(mids).forEach((mk) => {
-            let avg = 0;
-            mids[mk].forEach((mkv) => (avg += mkv));
-            avg /= mids[mk].length;
-
-            context.lineWidth = 5;
-            context.setLineDash([15, 15]);
-            context.beginPath();
-            context.moveTo(avg, height / 2);
-            context.lineTo(avg, (-1 * height) / 2 + 100);
-            context.stroke();
-
-            context.font = `${Math.max(14, width * 0.015)}px Arial`;
-            context.textAlign = 'center';
-            context.textBaseline = 'bottom';
-            context.fillText(
-              `${mk} (${mids[mk].length})`,
-              avg,
-              (-1 * height) / 2 + 75,
-            );
-          });
-        } else {
-          context.font = `${Math.max(14, width * 0.015)}px Arial`;
-          context.textAlign = 'center';
-          context.textBaseline = 'bottom';
-          context.fillText('(n = 4048)', 0, (-1 * height) / 2 + 75);
-        }
-
+      const k = stateKey(stateRef.current);
+      if (k) {
+        // Single pass: running sum + count per category
+        const sums = new Map();
         for (let i = 0; i < nodes.length; ++i) {
           const d = nodes[i];
-          context.beginPath();
-          context.moveTo(d.x + d.age, d.y);
-          context.arc(d.x, d.y, d.age - 1, 0, 2 * Math.PI);
-          context.fillStyle = color(d.group);
-          context.fill();
+          const s = sums.get(d[k]);
+          if (s) {
+            s.sum += d.x;
+            s.count += 1;
+          } else {
+            sums.set(d[k], { sum: d.x, count: 1 });
+          }
         }
-        context.restore();
+
+        context.lineWidth = 5;
+        context.setLineDash([15, 15]);
+        context.beginPath();
+        sums.forEach(({ sum, count }) => {
+          const avg = sum / count;
+          context.moveTo(avg, height / 2);
+          context.lineTo(avg, -height / 2 + 100);
+        });
+        context.stroke();
+
+        sums.forEach(({ sum, count }, mk) => {
+          context.fillText(`${mk} (${count})`, sum / count, -height / 2 + 75);
+        });
+      } else {
+        context.fillText(`(n = ${nodes.length})`, 0, -height / 2 + 75);
       }
 
-      // Select all radio buttons with the name "state"
-      const radioButtons = document.querySelectorAll('input[name="state"]');
+      for (const [fill, bucket] of colorBuckets) {
+        context.beginPath();
+        for (let i = 0; i < bucket.length; ++i) {
+          const d = bucket[i];
+          const r = Math.max(0, d.age - 1);
+          context.moveTo(d.x + r, d.y);
+          context.arc(d.x, d.y, r, 0, 2 * Math.PI);
+        }
+        context.fillStyle = fill;
+        context.fill();
+      }
 
-      // Add event listeners to the buttons
-      radioButtons.forEach((radio) => {
-        radio.addEventListener('change', updateTargetPositions);
-      });
-    })();
-  }, [dimensions]);
+      context.restore();
+    };
+
+    const simulation = d3
+      .forceSimulation(nodes)
+      // alphaTarget 0 lets the simulation actually come to rest and stop ticking
+      .alphaTarget(0)
+      .alphaDecay(ALPHA_DECAY)
+      .force('y', d3.forceY(0).strength(XY_FORCE))
+      .force(
+        'collide',
+        d3
+          .forceCollide()
+          .radius((d) => d.age + 1)
+          .iterations(3)
+          .strength(FORCE_COLLIDE),
+      )
+      .on('tick', ticked);
+
+    const k = stateKey(stateRef.current);
+    simulation.force(
+      'x',
+      d3
+        .forceX((d) => (k ? targetXRef.current[k][d[k]] : 0))
+        .strength(XY_FORCE),
+    );
+
+    simulationRef.current = simulation;
+
+    // Pause while scrolled off-screen
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        if (simulation.alpha() >= simulation.alphaMin()) simulation.restart();
+      } else {
+        simulation.stop();
+      }
+    });
+    observer.observe(canvas);
+
+    return () => {
+      observer.disconnect();
+      simulation.stop();
+      simulation.on('tick', null);
+      simulationRef.current = null;
+    };
+  }, [dimensions, nodes, uniqueValues, colorBuckets]);
+
+  // Re-target when the selected view changes
+  useEffect(() => {
+    stateRef.current = selectedState;
+    const simulation = simulationRef.current;
+    if (!simulation) return;
+
+    const k = stateKey(selectedState);
+    simulation.force(
+      'x',
+      d3
+        .forceX((d) => (k ? targetXRef.current[k][d[k]] : 0))
+        .strength(XY_FORCE),
+    );
+    simulation.alpha(1).restart();
+  }, [selectedState]);
 
   return (
     <div
@@ -227,7 +253,8 @@ const VizComponent = () => {
               <input
                 id={option.value}
                 type='radio'
-                defaultChecked={option.value === 'state-def'}
+                checked={selectedState === option.value}
+                onChange={() => setSelectedState(option.value)}
                 name='state'
                 className='h-4 w-4 border-gray-300 bg-gray-100 text-blue-600 focus:ring-2 focus:ring-blue-500'
               />
