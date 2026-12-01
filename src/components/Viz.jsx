@@ -1,23 +1,39 @@
 import * as d3 from 'd3';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
+import Button from '@/components/buttons/Button';
+
 import VIZ_JSON from '~/data/viz.json';
 
-const vizOptions = [
-  { value: 'state-def', label: 'Default' },
-  { value: 'state-group', label: 'T2DM Status' },
-  { value: 'state-age', label: 'Decade' },
-  { value: 'state-site', label: 'Site' },
-  { value: 'state-split', label: 'Splits' },
-  { value: 'state-Clinical', label: 'Clinical' },
-  { value: 'state-ECG', label: 'ECG' },
-  { value: 'state-FLIO', label: 'FLIO' },
-  { value: 'state-OCT', label: 'OCT' },
-  { value: 'state-OCTA', label: 'OCTA' },
-  { value: 'state-CFP', label: 'CFP' },
-  { value: 'state-Fitness', label: 'Fitness' },
-  { value: 'state-CGM', label: 'CGM' },
-  { value: 'state-Env', label: 'Env' },
+const vizOptionGroups = [
+  {
+    id: 'viz-group-by',
+    label: 'Group by',
+    gridClassName: 'grid-cols-2 sm:grid-cols-5',
+    options: [
+      { value: 'state-def', label: 'Default' },
+      { value: 'state-group', label: 'T2DM Status' },
+      { value: 'state-age', label: 'Decade' },
+      { value: 'state-site', label: 'Site' },
+      { value: 'state-split', label: 'Splits' },
+    ],
+  },
+  {
+    id: 'viz-data-availability',
+    label: 'Data availability',
+    gridClassName: 'grid-cols-3 sm:grid-cols-5 lg:grid-cols-9',
+    options: [
+      { value: 'state-Clinical', label: 'Clinical' },
+      { value: 'state-ECG', label: 'ECG' },
+      { value: 'state-FLIO', label: 'FLIO' },
+      { value: 'state-OCT', label: 'OCT' },
+      { value: 'state-OCTA', label: 'OCTA' },
+      { value: 'state-CFP', label: 'CFP' },
+      { value: 'state-Fitness', label: 'Fitness' },
+      { value: 'state-CGM', label: 'CGM' },
+      { value: 'state-Env', label: 'Environment' },
+    ],
+  },
 ];
 
 const XY_FORCE = 0.039;
@@ -28,6 +44,15 @@ const FIXED_ORDER = {
   group: ['Healthy', 'Pre-T2DM', 'Non-insulin T2DM', 'Insulin T2DM'],
   split: ['train', 'val', 'test'],
 };
+
+// Colorblind-safe (Okabe-Ito) palette
+const GROUP_COLORS = {
+  Healthy: '#0072B2',
+  'Pre-T2DM': '#E69F00',
+  'Non-insulin T2DM': '#009E73',
+  'Insulin T2DM': '#CC79A7',
+};
+const FALLBACK_COLOR = '#999999';
 
 // Sorted unique values per key (computed once, independent of size)
 const getUniqueValues = (data) => {
@@ -77,16 +102,17 @@ const VizComponent = () => {
   const nodes = VIZ_JSON;
   const uniqueValues = useMemo(() => getUniqueValues(nodes), [nodes]);
 
-  // Pre-bucket nodes by color so each frame does one fill() per color
-  const colorBuckets = useMemo(() => {
-    const color = d3.scaleOrdinal(d3.schemeTableau10);
+  // Pre-bucket nodes by group so each frame does one fill() per group
+  const groupBuckets = useMemo(() => {
     const buckets = new Map();
     nodes.forEach((d) => {
-      const c = color(d.group);
-      if (!buckets.has(c)) buckets.set(c, []);
-      buckets.get(c).push(d);
+      if (!buckets.has(d.group)) buckets.set(d.group, []);
+      buckets.get(d.group).push(d);
     });
-    return Array.from(buckets.entries());
+    return Array.from(buckets.entries()).map(([group, bucket]) => [
+      GROUP_COLORS[group] ?? FALLBACK_COLOR,
+      bucket,
+    ]);
   }, [nodes]);
 
   // Debounced resize
@@ -207,7 +233,7 @@ const VizComponent = () => {
 
       context.scale(scale, scale);
 
-      for (const [fill, bucket] of colorBuckets) {
+      for (const [color, bucket] of groupBuckets) {
         context.beginPath();
         for (let i = 0; i < bucket.length; ++i) {
           const d = bucket[i];
@@ -215,7 +241,7 @@ const VizComponent = () => {
           context.moveTo(d.x + r, d.y);
           context.arc(d.x, d.y, r, 0, 2 * Math.PI);
         }
-        context.fillStyle = fill;
+        context.fillStyle = color;
         context.fill();
       }
 
@@ -263,7 +289,7 @@ const VizComponent = () => {
       simulation.on('tick', null);
       simulationRef.current = null;
     };
-  }, [dimensions, nodes, uniqueValues, colorBuckets]);
+  }, [dimensions, nodes, uniqueValues, groupBuckets]);
 
   // Re-target when the selected view changes
   useEffect(() => {
@@ -286,25 +312,44 @@ const VizComponent = () => {
       ref={containerRef}
       className='mx-auto flex max-w-screen-2xl flex-col items-center'
     >
-      <ul className='w-full items-center divide-x rounded-lg border border-gray-200 bg-white py-1 px-2 text-sm font-medium text-gray-900 sm:flex'>
-        {vizOptions.map((option) => (
-          <li className='w-full' key={option.value}>
-            <div className='flex items-center pl-2'>
-              <input
-                id={option.value}
-                type='radio'
-                checked={selectedState === option.value}
-                onChange={() => setSelectedState(option.value)}
-                name='state'
-                className='h-4 w-4 border-gray-300 bg-gray-100 text-blue-600 focus:ring-2 focus:ring-blue-500'
-              />
-              <label
-                htmlFor={option.value}
-                className='w-max py-3 pr-2 pl-2 text-sm font-medium text-gray-900'
-              >
-                {option.label}
-              </label>
+      <div className='flex w-full flex-col gap-4 rounded-lg border border-gray-200 bg-white p-4 shadow-sm'>
+        {vizOptionGroups.map(({ id, label, gridClassName, options }) => (
+          <div key={id} role='group' aria-labelledby={id}>
+            <h2
+              id={id}
+              className='mb-2 text-left text-xs font-semibold tracking-wide text-gray-500'
+            >
+              {label}
+            </h2>
+            <div className={`grid gap-2 ${gridClassName}`}>
+              {options.map((option) => {
+                const selected = selectedState === option.value;
+                return (
+                  <Button
+                    key={option.value}
+                    variant={selected ? 'primary' : 'outline'}
+                    aria-pressed={selected}
+                    onClick={() => setSelectedState(option.value)}
+                    className='w-full justify-center text-sm'
+                  >
+                    {option.label}
+                  </Button>
+                );
+              })}
             </div>
+          </div>
+        ))}
+      </div>
+
+      <ul className='mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-gray-900'>
+        {FIXED_ORDER.group.map((group) => (
+          <li key={group} className='flex items-center gap-2'>
+            <span
+              className='inline-block h-3.5 w-3.5 rounded-full'
+              style={{ backgroundColor: GROUP_COLORS[group] }}
+              aria-hidden='true'
+            />
+            {group}
           </li>
         ))}
       </ul>
