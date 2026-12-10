@@ -51,6 +51,28 @@ const Dataset: React.FC = () => {
               <Viz />
             </div>
           </section>
+
+          <section className='w-full py-16'>
+            <div className='mx-auto max-w-screen-xl px-4 sm:px-8'>
+              <div className='mb-6 '>
+                <h2 className='mb-2 text-center text-3xl font-bold tracking-tight sm:text-4xl'>
+                  Explore the data further
+                </h2>
+                <p className='text-lg text-slate-600'>
+                  See where each AI-READI measurement comes from, from wearable sensors
+                  to clinical data. All data shown is synthetic and is provided for illustrative purposes only.
+                </p>
+              </div>
+
+              <iframe
+                src='https://phenome.aireadi.org/'
+                title='AI-READI Phenome'
+                className='h-[800px] w-full rounded-lg border-0 shadow'
+                loading='lazy'
+                allowFullScreen
+              />
+            </div>
+          </section>
         </main>
       </Layout>
     </>
