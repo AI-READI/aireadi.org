@@ -71,6 +71,18 @@ const Dataset: React.FC = () => {
                 loading='lazy'
                 allowFullScreen
               />
+
+              <p className='mt-2 text-right text-sm text-slate-500'>                    Visualization designed by{' '}
+                  <a
+                    href='https://github.com/billchen0/AI-READI-Phenome'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='underline hover:text-slate-700'
+                  >
+                    Bill Chen
+                  </a>
+                  .
+                </p>
             </div>
           </section>
         </main>
