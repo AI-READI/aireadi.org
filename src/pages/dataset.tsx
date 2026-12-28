@@ -17,13 +17,13 @@ const Dataset: React.FC = () => {
         <main>
           <SkipNavContent />
 
-          <section className='mx-auto grid max-w-screen-xl py-8 font-primary lg:grid-cols-12 lg:gap-8 xl:gap-0'>
-            <div className='mx-auto place-self-center px-6 py-2 lg:col-span-9 xl:px-0'>
+          <section className='w-full px-4 py-8 font-primary sm:px-8'>
+            <div className='mx-auto max-w-screen-2xl py-2 xl:pr-96'>
               <h1 className='relative pb-4 text-4xl font-black sm:text-5xl'>
                 About
               </h1>
 
-              <p className='relative pb-5 text-xl font-normal sm:text-2xl'>
+              <p className='relative max-w-5xl pb-5 text-xl font-normal sm:text-2xl'>
                 The AI-READI dataset is accessible from FAIRhub at fairhub.io.
                 The dataset's landing page on FAIRhub contains various
                 information about the dataset. Additional details are available
@@ -41,21 +41,10 @@ const Dataset: React.FC = () => {
             </div>
           </section>
 
-          <section className='bg-slate-50 pb-16 pt-4'>
-            <div className='px-4 sm:px-8'>
-              <div className='m-2 mx-auto max-w-screen-xl rounded-lg p-4 text-center'>
-                <h1 className='mb-2 text-3xl font-bold tracking-tight sm:text-4xl'>
-                  Dataset snapshot
-                </h1>
-              </div>
-              <Viz />
-            </div>
-          </section>
-
-          <section className='w-full py-16'>
-            <div className='mx-auto max-w-screen-xl px-4 sm:px-8'>
+          <section className='w-full px-4 py-16 sm:px-8'>
+            <div className='mx-auto max-w-screen-2xl'>
               <div className='mb-6 '>
-                <h2 className='mb-2 text-center text-3xl font-bold tracking-tight sm:text-4xl'>
+                <h2 className='mb-2 text-3xl font-bold tracking-tight sm:text-4xl'>
                   Explore the data further
                 </h2>
                 <p className='text-lg text-slate-600'>
@@ -98,6 +87,18 @@ const Dataset: React.FC = () => {
                 </p>
             </div>
           </section>
+
+          <section className='bg-slate-50 pb-16 pt-4'>
+            <div className='px-4 sm:px-8'>
+              <div className='m-2 mx-auto max-w-screen-xl rounded-lg p-4 text-center'>
+                <h1 className='mb-2 text-3xl font-bold tracking-tight sm:text-4xl'>
+                  Dataset snapshot
+                </h1>
+              </div>
+              <Viz />
+            </div>
+          </section>
+
         </main>
       </Layout>
     </>
