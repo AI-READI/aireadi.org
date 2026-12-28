@@ -62,6 +62,19 @@ const Dataset: React.FC = () => {
                   See where each AI-READI measurement comes from, from wearable sensors
                   to clinical data. All data shown is synthetic and is provided for illustrative purposes only.
                 </p>
+
+                <p className='mt-2 text-lg text-slate-600'>
+                  Explore the full visualization at{' '}
+                  <a
+                    href='https://phenome.aireadi.org/'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='text-sky-600 hover:underline'
+                  >
+                    phenome.aireadi.org
+                  </a>
+                  .
+                </p>
               </div>
 
               <iframe
