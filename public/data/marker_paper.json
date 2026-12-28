@@ -313,6 +313,33 @@
       "citation": "[{'name': 'Nebeker, C.', 'link': 'https://scholar.google.com/citations?user=m-dJGA8AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'm-dJGA8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=m-dJGA8AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Bélisle-Pipon, J.C.', 'link': 'https://scholar.google.com/citations?user=VbagsygAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'VbagsygAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=VbagsygAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Collins, B.X.', 'link': 'https://scholar.google.com/citations?user=XrQbg1IAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'XrQbg1IAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=XrQbg1IAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Cordes, A.', 'link': 'https://scholar.google.com/citations?user=LjrtfRQAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'LjrtfRQAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=LjrtfRQAAAAJ&engine=google_scholar_author&hl=en'}] (None). Ethical sourcing in the context of health data supply chain management: a value sensitive design approach. C Nebeker, JC Bélisle-Pipon, BX Collins, A Cordes… - JAMIA …, 2025 - academic.oup.com."
     },
     {
+      "title": "Beyond convolutions and supervised learning with transformers and representation learning for retinal image analysis",
+      "authors": [
+        {
+          "name": "Wu, Y.",
+          "link": "https://scholar.google.com/citations?user=P85B8xsAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "P85B8xsAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=P85B8xsAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Lee, C.S.",
+          "link": "https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "Ds-OxHwAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Lee, A.Y.",
+          "link": "https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "E84LrtYAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "Y Wu, CS Lee, AY Lee - Progress in retinal and eye research, 2026 - Elsevier",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1350946225000928",
+      "citation": "[{'name': 'Wu, Y.', 'link': 'https://scholar.google.com/citations?user=P85B8xsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'P85B8xsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=P85B8xsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}] (None). Beyond convolutions and supervised learning with transformers and representation learning for retinal image analysis. Y Wu, CS Lee, AY Lee - Progress in retinal and eye research, 2026 - Elsevier."
+    },
+    {
       "title": "Lack of association between hemoglobin A1c and continuous glucose monitor metrics among individuals with prediabetes and normoglycemia",
       "authors": [
         {
@@ -359,33 +386,6 @@
       "source": "A McCarthy, MDI Valenzuela, MDRWS Chen… - Ophthalmology …, 2025 - Elsevier",
       "link": "https://www.sciencedirect.com/science/article/pii/S2666914525001459",
       "citation": "[{'name': 'McCarthy, A.', 'link': 'https://scholar.google.com/citations?user=IHT8v90AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'IHT8v90AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=IHT8v90AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Valenzuela, M.D.I.'}, {'name': 'Chen, M.D.R.W.S.', 'link': 'https://scholar.google.com/citations?user=8U_JqqkAAAAJ&hl=en&num=20&oi=sra', 'author_id': '8U_JqqkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=8U_JqqkAAAAJ&engine=google_scholar_author&hl=en'}] (None). A practical guide to evaluating artificial intelligence imaging models in scientific literature. A McCarthy, MDI Valenzuela, MDRWS Chen… - Ophthalmology …, 2025 - Elsevier."
-    },
-    {
-      "title": "Beyond convolutions and supervised learning with transformers and representation learning for retinal image analysis",
-      "authors": [
-        {
-          "name": "Wu, Y.",
-          "link": "https://scholar.google.com/citations?user=P85B8xsAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "P85B8xsAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=P85B8xsAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Lee, C.S.",
-          "link": "https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "Ds-OxHwAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Lee, A.Y.",
-          "link": "https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "E84LrtYAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
-        }
-      ],
-      "year": 2025,
-      "source": "Y Wu, CS Lee, AY Lee - Progress in retinal and eye research, 2025 - Elsevier",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1350946225000928",
-      "citation": "[{'name': 'Wu, Y.', 'link': 'https://scholar.google.com/citations?user=P85B8xsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'P85B8xsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=P85B8xsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}] (None). Beyond convolutions and supervised learning with transformers and representation learning for retinal image analysis. Y Wu, CS Lee, AY Lee - Progress in retinal and eye research, 2025 - Elsevier."
     },
     {
       "title": "A reinforcement learning approach to synthetic data generation",
@@ -532,6 +532,30 @@
       "citation": "[{'name': 'Farahmand, E.', 'link': 'https://scholar.google.com/citations?user=9nBF7mwAAAAJ&hl=en&num=20&oi=sra', 'author_id': '9nBF7mwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=9nBF7mwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Azghan, R.R.', 'link': 'https://scholar.google.com/citations?user=IWNYf0UAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'IWNYf0UAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=IWNYf0UAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Chatrudi, N.T.', 'link': 'https://scholar.google.com/citations?user=ECT_awsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ECT_awsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ECT_awsAAAAJ&engine=google_scholar_author&hl=en'}] (None). Glumind: Multimodal parallel attention and knowledge retention for robust cross-population blood glucose forecasting. E Farahmand, RR Azghan, NT Chatrudi… - arXiv preprint arXiv …, 2025 - arxiv.org."
     },
     {
+      "title": "Towards Generalizable Artificial Intelligence in Ophthalmology",
+      "authors": [
+        {
+          "name": "Farrell, S.",
+          "link": "https://scholar.google.com/citations?user=ntcK4_cAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "ntcK4_cAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ntcK4_cAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Wang, M."
+        },
+        {
+          "name": "Hernandez-Boussard, T.",
+          "link": "https://scholar.google.com/citations?user=ht_PaFUAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "ht_PaFUAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ht_PaFUAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "S Farrell, M Wang, T Hernandez-Boussard… - Progress in Retinal and …, 2026 - Elsevier",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1350946226001242",
+      "citation": "[{'name': 'Farrell, S.', 'link': 'https://scholar.google.com/citations?user=ntcK4_cAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ntcK4_cAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ntcK4_cAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Wang, M.'}, {'name': 'Hernandez-Boussard, T.', 'link': 'https://scholar.google.com/citations?user=ht_PaFUAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ht_PaFUAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ht_PaFUAAAAJ&engine=google_scholar_author&hl=en'}] (None). Towards Generalizable Artificial Intelligence in Ophthalmology. S Farrell, M Wang, T Hernandez-Boussard… - Progress in Retinal and …, 2026 - Elsevier."
+    },
+    {
       "title": "Open Data Sharing in Clinical Research and Participants Privacy: Challenges and Opportunities in the Era of Artificial Intelligence",
       "authors": [
         {
@@ -676,6 +700,33 @@
       "citation": "[{'name': 'Isaac, S.', 'link': 'https://scholar.google.com/citations?user=z6srWlAAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'z6srWlAAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=z6srWlAAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Collin, Y.', 'link': 'https://scholar.google.com/citations?user=-pRhVEcAAAAJ&hl=en&num=20&oi=sra', 'author_id': '-pRhVEcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=-pRhVEcAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Patel, C.', 'link': 'https://scholar.google.com/citations?user=Ecjx73cAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ecjx73cAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ecjx73cAAAAJ&engine=google_scholar_author&hl=en'}] (None). SSM-CGM: Interpretable State-Space Forecasting Model of Continuous Glucose Monitoring for Personalized Diabetes Management. S Isaac, Y Collin, C Patel - arXiv preprint arXiv:2510.04386, 2025 - arxiv.org."
     },
     {
+      "title": "Fairness Evaluation for Diffusion and Flow Models Should Account for the Generation Path: Implications for Clinical Imaging",
+      "authors": [
+        {
+          "name": "Raghavan, D.",
+          "link": "https://scholar.google.com/citations?user=Es2rM14AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "Es2rM14AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Es2rM14AAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Singh, A.",
+          "link": "https://scholar.google.com/citations?user=cTBVuuAAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "cTBVuuAAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=cTBVuuAAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Madabhushi, A.",
+          "link": "https://scholar.google.com/citations?user=deMrrCkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "deMrrCkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=deMrrCkAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "D Raghavan, A Singh, A Madabhushi - arXiv preprint arXiv:2611.28077, 2026 - arxiv.org",
+      "link": "https://arxiv.org/abs/2611.28077",
+      "citation": "[{'name': 'Raghavan, D.', 'link': 'https://scholar.google.com/citations?user=Es2rM14AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Es2rM14AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Es2rM14AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Singh, A.', 'link': 'https://scholar.google.com/citations?user=cTBVuuAAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'cTBVuuAAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=cTBVuuAAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Madabhushi, A.', 'link': 'https://scholar.google.com/citations?user=deMrrCkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'deMrrCkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=deMrrCkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Fairness Evaluation for Diffusion and Flow Models Should Account for the Generation Path: Implications for Clinical Imaging. D Raghavan, A Singh, A Madabhushi - arXiv preprint arXiv:2611.28077, 2026 - arxiv.org."
+    },
+    {
       "title": "Beyond fixed thresholds: optimizing summaries of wearable device data via piecewise linearization of quantile functions",
       "authors": [
         {
@@ -760,43 +811,40 @@
       "title": "A Simulation Procedure for Stereological Correction of Early AMD Lesion Sizes Observed in Single OCT-B-Scans",
       "authors": [
         {
-          "name": "Wagner, M.",
-          "link": "https://scholar.google.com/citations?user=OS0Mg68AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "OS0Mg68AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=OS0Mg68AAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Wagner, M."
         },
         {
           "name": "Leutloff, C.J."
         }
       ],
       "year": 2026,
-      "source": "M Wagner, CJ Leutloff… - … Vision Science & …, 2026 - tvst.arvojournals.org",
-      "link": "https://tvst.arvojournals.org/article.aspx?articleid=2811366",
-      "citation": "[{'name': 'Wagner, M.', 'link': 'https://scholar.google.com/citations?user=OS0Mg68AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'OS0Mg68AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=OS0Mg68AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Leutloff, C.J.'}] (None). A Simulation Procedure for Stereological Correction of Early AMD Lesion Sizes Observed in Single OCT-B-Scans. M Wagner, CJ Leutloff… - … Vision Science & …, 2026 - tvst.arvojournals.org."
+      "source": "M Wagner, CJ Leutloff… - … Vision Science and …, 2026 - tvst.arvojournals.org",
+      "link": "https://tvst.arvojournals.org/view/journals/tvst/15/1/article-p21.xml",
+      "citation": "[{'name': 'Wagner, M.'}, {'name': 'Leutloff, C.J.'}] (None). A Simulation Procedure for Stereological Correction of Early AMD Lesion Sizes Observed in Single OCT-B-Scans. M Wagner, CJ Leutloff… - … Vision Science and …, 2026 - tvst.arvojournals.org."
     },
     {
-      "title": "Patient perceptions of artificial intelligence in ophthalmology: a cross-sectional survey study",
+      "title": "BioSync: Transformer fusion for a multimodal wearable digital biomarker",
       "authors": [
         {
-          "name": "McCarthy, A.",
-          "link": "https://scholar.google.com/citations?user=IHT8v90AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "IHT8v90AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=IHT8v90AAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Mohammadabadi, S.M.S.",
+          "link": "https://scholar.google.com/citations?user=tkhCR5IAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "tkhCR5IAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=tkhCR5IAAAAJ&engine=google_scholar_author&hl=en"
         },
         {
-          "name": "Eltemsah, L."
+          "name": "Montgomery, S."
         },
         {
-          "name": "Cui, A."
-        },
-        {
-          "name": "Diamond, M.E."
+          "name": "Tavakkoli, A.",
+          "link": "https://scholar.google.com/citations?user=BEVcZZYAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "BEVcZZYAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=BEVcZZYAAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
       "year": 2026,
-      "source": "A McCarthy, L Eltemsah, A Cui, ME Diamond… - British Journal of …, 2026 - bjo.bmj.com",
-      "link": "https://bjo.bmj.com/content/110/9/1097.abstract",
-      "citation": "[{'name': 'McCarthy, A.', 'link': 'https://scholar.google.com/citations?user=IHT8v90AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'IHT8v90AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=IHT8v90AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Eltemsah, L.'}, {'name': 'Cui, A.'}, {'name': 'Diamond, M.E.'}] (None). Patient perceptions of artificial intelligence in ophthalmology: a cross-sectional survey study. A McCarthy, L Eltemsah, A Cui, ME Diamond… - British Journal of …, 2026 - bjo.bmj.com."
+      "source": "SMS Mohammadabadi, S Montgomery, A Tavakkoli - Smart Health, 2026 - Elsevier",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2352648326001121",
+      "citation": "[{'name': 'Mohammadabadi, S.M.S.', 'link': 'https://scholar.google.com/citations?user=tkhCR5IAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'tkhCR5IAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=tkhCR5IAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Montgomery, S.'}, {'name': 'Tavakkoli, A.', 'link': 'https://scholar.google.com/citations?user=BEVcZZYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'BEVcZZYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=BEVcZZYAAAAJ&engine=google_scholar_author&hl=en'}] (None). BioSync: Transformer fusion for a multimodal wearable digital biomarker. SMS Mohammadabadi, S Montgomery, A Tavakkoli - Smart Health, 2026 - Elsevier."
     },
     {
       "title": "Accelerating the development of bioelectronic medicine: outcomes and innovations from the NIH SPARC initiative",
@@ -829,6 +877,30 @@
       "citation": "[{'name': 'Patel, B.', 'link': 'https://scholar.google.com/citations?user=qcplYooAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'qcplYooAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=qcplYooAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Pikov, V.', 'link': 'https://scholar.google.com/citations?user=a0jl-PEAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'a0jl-PEAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=a0jl-PEAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Damaser, M.S.', 'link': 'https://scholar.google.com/citations?user=Tc0Z7lsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Tc0Z7lsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Tc0Z7lsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Boline, J.'}] (None). Accelerating the development of bioelectronic medicine: outcomes and innovations from the NIH SPARC initiative. B Patel, V Pikov, MS Damaser, J Boline… - Bioelectronic …, 2026 - Springer."
     },
     {
+      "title": "Patient perceptions of artificial intelligence in ophthalmology: a cross-sectional survey study",
+      "authors": [
+        {
+          "name": "McCarthy, A.",
+          "link": "https://scholar.google.com/citations?user=IHT8v90AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "IHT8v90AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=IHT8v90AAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Eltemsah, L."
+        },
+        {
+          "name": "Cui, A."
+        },
+        {
+          "name": "Diamond, M.E."
+        }
+      ],
+      "year": 2026,
+      "source": "A McCarthy, L Eltemsah, A Cui, ME Diamond… - British Journal of …, 2026 - bjo.bmj.com",
+      "link": "https://bjo.bmj.com/content/110/9/1097.abstract",
+      "citation": "[{'name': 'McCarthy, A.', 'link': 'https://scholar.google.com/citations?user=IHT8v90AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'IHT8v90AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=IHT8v90AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Eltemsah, L.'}, {'name': 'Cui, A.'}, {'name': 'Diamond, M.E.'}] (None). Patient perceptions of artificial intelligence in ophthalmology: a cross-sectional survey study. A McCarthy, L Eltemsah, A Cui, ME Diamond… - British Journal of …, 2026 - bjo.bmj.com."
+    },
+    {
       "title": "Deep learning strategies for estimating retinal thickness from fundus images: a comparative study with multi-device data",
       "authors": [
         {
@@ -856,30 +928,6 @@
       "citation": "[{'name': 'Takahashi, N.', 'link': 'https://scholar.google.com/citations?user=02J65HIAAAAJ&hl=en&num=20&oi=sra', 'author_id': '02J65HIAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=02J65HIAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Gadiraju, N.'}, {'name': 'Kim, J.E.'}, {'name': 'Wang, J.K.', 'link': 'https://scholar.google.com/citations?user=JONF6z0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'JONF6z0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=JONF6z0AAAAJ&engine=google_scholar_author&hl=en'}] (None). Deep learning strategies for estimating retinal thickness from fundus images: a comparative study with multi-device data. N Takahashi, N Gadiraju, JE Kim, JK Wang - Scientific Reports, 2026 - nature.com."
     },
     {
-      "title": "Benchmarking Vision Encoders for Image Classification in Ophthalmology",
-      "authors": [
-        {
-          "name": "Zoellin, J."
-        },
-        {
-          "name": "Merk, C.",
-          "link": "https://scholar.google.com/citations?user=iWCUeW0AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "iWCUeW0AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=iWCUeW0AAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "György, B.",
-          "link": "https://scholar.google.com/citations?user=Uk-LWCcAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "Uk-LWCcAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Uk-LWCcAAAAJ&engine=google_scholar_author&hl=en"
-        }
-      ],
-      "year": 2026,
-      "source": "J Zoellin, C Merk, B György - Computational and Structural …, 2026 - spj.science.org",
-      "link": "https://spj.science.org/doi/abs/10.34133/csbj.0178",
-      "citation": "[{'name': 'Zoellin, J.'}, {'name': 'Merk, C.', 'link': 'https://scholar.google.com/citations?user=iWCUeW0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'iWCUeW0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=iWCUeW0AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'György, B.', 'link': 'https://scholar.google.com/citations?user=Uk-LWCcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Uk-LWCcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Uk-LWCcAAAAJ&engine=google_scholar_author&hl=en'}] (None). Benchmarking Vision Encoders for Image Classification in Ophthalmology. J Zoellin, C Merk, B György - Computational and Structural …, 2026 - spj.science.org."
-    },
-    {
       "title": "Continuous Glucose Monitoring Methods Evaluation and Recommendations for Reporting Guidelines",
       "authors": [
         {
@@ -904,52 +952,28 @@
       "citation": "[{'name': 'DuNova, A.Y.', 'link': 'https://scholar.google.com/citations?user=jRhSi08AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'jRhSi08AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=jRhSi08AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Rand, C.M.', 'link': 'https://scholar.google.com/citations?user=So-UQk4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'So-UQk4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=So-UQk4AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Shao, M.M.'}] (None). Continuous Glucose Monitoring Methods Evaluation and Recommendations for Reporting Guidelines. AY DuNova, CM Rand, MM Shao… - Diabetes …, 2026 - journals.sagepub.com."
     },
     {
-      "title": "Performance of the RETFound Foundation Model in Detecting Diabetes: A Multimodal Fusion Analysis of the AI-READI Dataset",
+      "title": "Benchmarking Vision Encoders for Image Classification in Ophthalmology",
       "authors": [
         {
-          "name": "Djulbegovic, M.B.",
-          "link": "https://scholar.google.com/citations?user=r6jTCUcAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "r6jTCUcAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=r6jTCUcAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Zoellin, J."
         },
         {
-          "name": "Marshall, R."
+          "name": "Merk, C.",
+          "link": "https://scholar.google.com/citations?user=iWCUeW0AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "iWCUeW0AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=iWCUeW0AAAAJ&engine=google_scholar_author&hl=en"
         },
         {
-          "name": "Antonietti, M."
+          "name": "György, B.",
+          "link": "https://scholar.google.com/citations?user=Uk-LWCcAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "Uk-LWCcAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Uk-LWCcAAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
       "year": 2026,
-      "source": "MB Djulbegovic, R Marshall, M Antonietti… - Ophthalmology …, 2026 - Elsevier",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2666914526003842",
-      "citation": "[{'name': 'Djulbegovic, M.B.', 'link': 'https://scholar.google.com/citations?user=r6jTCUcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'r6jTCUcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=r6jTCUcAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Marshall, R.'}, {'name': 'Antonietti, M.'}] (None). Performance of the RETFound Foundation Model in Detecting Diabetes: A Multimodal Fusion Analysis of the AI-READI Dataset. MB Djulbegovic, R Marshall, M Antonietti… - Ophthalmology …, 2026 - Elsevier."
-    },
-    {
-      "title": "From Medical Records to AI-Ready Datasets: A Practical Guide for Clinical Researchers",
-      "authors": [
-        {
-          "name": "Anghel, C.",
-          "link": "https://scholar.google.com/citations?user=ChXyW1MAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "ChXyW1MAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ChXyW1MAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Anghel, A.A.",
-          "link": "https://scholar.google.com/citations?user=y71HRs8AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "y71HRs8AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=y71HRs8AAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Craciun, M.V.",
-          "link": "https://scholar.google.com/citations?user=NHTUoosAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "NHTUoosAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=NHTUoosAAAAJ&engine=google_scholar_author&hl=en"
-        }
-      ],
-      "year": 2026,
-      "source": "C Anghel, AA Anghel, MV Craciun… - Journal of Clinical …, 2026 - mdpi.com",
-      "link": "https://www.mdpi.com/2077-0383/15/16/6297",
-      "citation": "[{'name': 'Anghel, C.', 'link': 'https://scholar.google.com/citations?user=ChXyW1MAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ChXyW1MAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ChXyW1MAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Anghel, A.A.', 'link': 'https://scholar.google.com/citations?user=y71HRs8AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'y71HRs8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=y71HRs8AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Craciun, M.V.', 'link': 'https://scholar.google.com/citations?user=NHTUoosAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'NHTUoosAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=NHTUoosAAAAJ&engine=google_scholar_author&hl=en'}] (None). From Medical Records to AI-Ready Datasets: A Practical Guide for Clinical Researchers. C Anghel, AA Anghel, MV Craciun… - Journal of Clinical …, 2026 - mdpi.com."
+      "source": "J Zoellin, C Merk, B György - Computational and Structural …, 2026 - spj.science.org",
+      "link": "https://spj.science.org/doi/abs/10.34133/csbj.0178",
+      "citation": "[{'name': 'Zoellin, J.'}, {'name': 'Merk, C.', 'link': 'https://scholar.google.com/citations?user=iWCUeW0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'iWCUeW0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=iWCUeW0AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'György, B.', 'link': 'https://scholar.google.com/citations?user=Uk-LWCcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Uk-LWCcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Uk-LWCcAAAAJ&engine=google_scholar_author&hl=en'}] (None). Benchmarking Vision Encoders for Image Classification in Ophthalmology. J Zoellin, C Merk, B György - Computational and Structural …, 2026 - spj.science.org."
     },
     {
       "title": "INSIGHT: Ingest and Standardize Glucose Harmonization Tool",
@@ -986,6 +1010,54 @@
       "source": "B Ehlert, K Shah, D Katarya, Y Wu, T Wang, MP Snyder - 2026 - journals.sagepub.com",
       "link": "https://journals.sagepub.com/doi/abs/10.1177/19322968261467778",
       "citation": "[{'name': 'Ehlert, B.'}, {'name': 'Shah, K.'}, {'name': 'Katarya, D.'}, {'name': 'Wu, Y.', 'link': 'https://scholar.google.com/citations?user=QE1tszYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'QE1tszYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=QE1tszYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Wang, T.', 'link': 'https://scholar.google.com/citations?user=hHiuCpIAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'hHiuCpIAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=hHiuCpIAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Snyder, M.P.', 'link': 'https://scholar.google.com/citations?user=YZYne64AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'YZYne64AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=YZYne64AAAAJ&engine=google_scholar_author&hl=en'}] (None). INSIGHT: Ingest and Standardize Glucose Harmonization Tool. B Ehlert, K Shah, D Katarya, Y Wu, T Wang, MP Snyder - 2026 - journals.sagepub.com."
+    },
+    {
+      "title": "From Medical Records to AI-Ready Datasets: A Practical Guide for Clinical Researchers",
+      "authors": [
+        {
+          "name": "Anghel, C.",
+          "link": "https://scholar.google.com/citations?user=ChXyW1MAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "ChXyW1MAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ChXyW1MAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Anghel, A.A.",
+          "link": "https://scholar.google.com/citations?user=y71HRs8AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "y71HRs8AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=y71HRs8AAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Craciun, M.V.",
+          "link": "https://scholar.google.com/citations?user=NHTUoosAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "NHTUoosAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=NHTUoosAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "C Anghel, AA Anghel, MV Craciun… - Journal of Clinical …, 2026 - mdpi.com",
+      "link": "https://www.mdpi.com/2077-0383/15/16/6297",
+      "citation": "[{'name': 'Anghel, C.', 'link': 'https://scholar.google.com/citations?user=ChXyW1MAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ChXyW1MAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ChXyW1MAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Anghel, A.A.', 'link': 'https://scholar.google.com/citations?user=y71HRs8AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'y71HRs8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=y71HRs8AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Craciun, M.V.', 'link': 'https://scholar.google.com/citations?user=NHTUoosAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'NHTUoosAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=NHTUoosAAAAJ&engine=google_scholar_author&hl=en'}] (None). From Medical Records to AI-Ready Datasets: A Practical Guide for Clinical Researchers. C Anghel, AA Anghel, MV Craciun… - Journal of Clinical …, 2026 - mdpi.com."
+    },
+    {
+      "title": "Performance of the RETFound Foundation Model in Detecting Diabetes: A Multimodal Fusion Analysis of the AI-READI Dataset",
+      "authors": [
+        {
+          "name": "Djulbegovic, M.B.",
+          "link": "https://scholar.google.com/citations?user=r6jTCUcAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "r6jTCUcAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=r6jTCUcAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Marshall, R."
+        },
+        {
+          "name": "Antonietti, M."
+        }
+      ],
+      "year": 2026,
+      "source": "MB Djulbegovic, R Marshall, M Antonietti… - Ophthalmology …, 2026 - Elsevier",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2666914526003842",
+      "citation": "[{'name': 'Djulbegovic, M.B.', 'link': 'https://scholar.google.com/citations?user=r6jTCUcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'r6jTCUcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=r6jTCUcAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Marshall, R.'}, {'name': 'Antonietti, M.'}] (None). Performance of the RETFound Foundation Model in Detecting Diabetes: A Multimodal Fusion Analysis of the AI-READI Dataset. MB Djulbegovic, R Marshall, M Antonietti… - Ophthalmology …, 2026 - Elsevier."
     },
     {
       "title": "An LLM-assisted framework for accelerated and verifiable clinical hypothesis testing from electronic health records",
@@ -1030,6 +1102,75 @@
       "citation": "[{'name': 'Gim, N.'}, {'name': 'Gim, I.', 'link': 'https://scholar.google.com/citations?user=ijsMF5IAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ijsMF5IAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ijsMF5IAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Jiang, Y.', 'link': 'https://scholar.google.com/citations?user=TR9oW0kAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'TR9oW0kAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=TR9oW0kAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Kihara, Y.', 'link': 'https://scholar.google.com/citations?user=p1dZ5qgAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'p1dZ5qgAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=p1dZ5qgAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Blazes, M.', 'link': 'https://scholar.google.com/citations?user=x5RVnAkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'x5RVnAkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=x5RVnAkAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Wu, Y.', 'link': 'https://scholar.google.com/citations?user=P85B8xsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'P85B8xsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=P85B8xsAAAAJ&engine=google_scholar_author&hl=en'}] (None). An LLM-assisted framework for accelerated and verifiable clinical hypothesis testing from electronic health records. N Gim, I Gim, Y Jiang, Y Kihara, M Blazes, Y Wu… - medRxiv, 2026 - pmc.ncbi.nlm.nih.gov."
     },
     {
+      "title": "RETFound for Diabetes Detection: Disease Severity, Multimodal Fusion, and Benchmarks against a Convolutional Network and Clinical Variables",
+      "authors": [
+        {
+          "name": "Djulbegovic, M.B.",
+          "link": "https://scholar.google.com/citations?user=r6jTCUcAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "r6jTCUcAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=r6jTCUcAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Marshall, R."
+        }
+      ],
+      "year": 2027,
+      "source": "MB Djulbegovic, R Marshall… - Ophthalmology …, 2027 - ophthalmologyscience.org",
+      "link": "https://www.ophthalmologyscience.org/article/S2666-9145(26)00384-2/fulltext",
+      "citation": "[{'name': 'Djulbegovic, M.B.', 'link': 'https://scholar.google.com/citations?user=r6jTCUcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'r6jTCUcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=r6jTCUcAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Marshall, R.'}] (None). RETFound for Diabetes Detection: Disease Severity, Multimodal Fusion, and Benchmarks against a Convolutional Network and Clinical Variables. MB Djulbegovic, R Marshall… - Ophthalmology …, 2027 - ophthalmologyscience.org."
+    },
+    {
+      "title": "Automated Assessment of OCT Angiography Image Quality Using the Artificial Intelligence Ready and Exploratory Atlas for Diabetes Insights Data Set",
+      "authors": [
+        {
+          "name": "Chen, J.S.",
+          "link": "https://scholar.google.com/citations?user=VF1TL5gAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "VF1TL5gAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=VF1TL5gAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Wedekind, L.E.",
+          "link": "https://scholar.google.com/citations?user=fsXJ8RkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "fsXJ8RkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=fsXJ8RkAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Legala, A."
+        },
+        {
+          "name": "Tenerelli, K."
+        }
+      ],
+      "year": 2026,
+      "source": "JS Chen, LE Wedekind, A Legala, K Tenerelli… - Ophthalmology …, 2026 - Elsevier",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2666914526002733",
+      "citation": "[{'name': 'Chen, J.S.', 'link': 'https://scholar.google.com/citations?user=VF1TL5gAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'VF1TL5gAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=VF1TL5gAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Wedekind, L.E.', 'link': 'https://scholar.google.com/citations?user=fsXJ8RkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'fsXJ8RkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=fsXJ8RkAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Legala, A.'}, {'name': 'Tenerelli, K.'}] (None). Automated Assessment of OCT Angiography Image Quality Using the Artificial Intelligence Ready and Exploratory Atlas for Diabetes Insights Data Set. JS Chen, LE Wedekind, A Legala, K Tenerelli… - Ophthalmology …, 2026 - Elsevier."
+    },
+    {
+      "title": "Digital Twins for Predictive Food Digestion and Precision Nutrition: Integrating Foodomics, Gut Microbiome Modeling, and Physiological Feedback",
+      "authors": [
+        {
+          "name": "Pawase, P.A.",
+          "link": "https://scholar.google.com/citations?user=gSIDGTIAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "gSIDGTIAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=gSIDGTIAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "de Souza Martins, G.A.",
+          "link": "https://scholar.google.com/citations?user=ZE7kdJwAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "ZE7kdJwAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ZE7kdJwAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Sangeetha, V.J."
+        }
+      ],
+      "year": 2026,
+      "source": "PA Pawase, GA de Souza Martins, VJ Sangeetha… - Food Biophysics, 2026 - Springer",
+      "link": "https://link.springer.com/article/10.1007/s11483-026-10262-1",
+      "citation": "[{'name': 'Pawase, P.A.', 'link': 'https://scholar.google.com/citations?user=gSIDGTIAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'gSIDGTIAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=gSIDGTIAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'de Souza Martins, G.A.', 'link': 'https://scholar.google.com/citations?user=ZE7kdJwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ZE7kdJwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ZE7kdJwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Sangeetha, V.J.'}] (None). Digital Twins for Predictive Food Digestion and Precision Nutrition: Integrating Foodomics, Gut Microbiome Modeling, and Physiological Feedback. PA Pawase, GA de Souza Martins, VJ Sangeetha… - Food Biophysics, 2026 - Springer."
+    },
+    {
       "title": "Data-derived Identity Verification as a principle for the dissemination, harmonization, and artificial intelligence reuse of sensitive biomedical data",
       "authors": [
         {
@@ -1049,30 +1190,6 @@
       "source": "BA Cordier, ES Benton, EJ Dysinger… - JAMIA …, 2026 - academic.oup.com",
       "link": "https://academic.oup.com/jamiaopen/article-abstract/9/3/ooag087/8711431",
       "citation": "[{'name': 'Cordier, B.A.', 'link': 'https://scholar.google.com/citations?user=jy5MB9MAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'jy5MB9MAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=jy5MB9MAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Benton, E.S.'}, {'name': 'Dysinger, E.J.'}] (None). Data-derived Identity Verification as a principle for the dissemination, harmonization, and artificial intelligence reuse of sensitive biomedical data. BA Cordier, ES Benton, EJ Dysinger… - JAMIA …, 2026 - academic.oup.com."
-    },
-    {
-      "title": "Automated Assessment of OCT Angiography Image Quality Using the Artificial Intelligence Ready and Exploratory Atlas for Diabetes Insights Data Set",
-      "authors": [
-        {
-          "name": "Chen, J.S.",
-          "link": "https://scholar.google.com/citations?user=VF1TL5gAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "VF1TL5gAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=VF1TL5gAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Wedekind, L.E.",
-          "link": "https://scholar.google.com/citations?user=fsXJ8RkAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "fsXJ8RkAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=fsXJ8RkAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Legala, A."
-        }
-      ],
-      "year": 2026,
-      "source": "JS Chen, LE Wedekind, A Legala… - Ophthalmology …, 2026 - pmc.ncbi.nlm.nih.gov",
-      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573739/",
-      "citation": "[{'name': 'Chen, J.S.', 'link': 'https://scholar.google.com/citations?user=VF1TL5gAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'VF1TL5gAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=VF1TL5gAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Wedekind, L.E.', 'link': 'https://scholar.google.com/citations?user=fsXJ8RkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'fsXJ8RkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=fsXJ8RkAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Legala, A.'}] (None). Automated Assessment of OCT Angiography Image Quality Using the Artificial Intelligence Ready and Exploratory Atlas for Diabetes Insights Data Set. JS Chen, LE Wedekind, A Legala… - Ophthalmology …, 2026 - pmc.ncbi.nlm.nih.gov."
     },
     {
       "title": "Association of diabetes severity with cognitive function in US adults: a cross-sectional analysis of the AI-READI multicentre cohort",
@@ -1099,42 +1216,6 @@
       "citation": "[{'name': 'Um, K.M.'}, {'name': 'Kim, B.J.', 'link': 'https://scholar.google.com/citations?user=PwVyu2sAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'PwVyu2sAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=PwVyu2sAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Ying, G.S.', 'link': 'https://scholar.google.com/citations?user=IUXZXc0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'IUXZXc0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=IUXZXc0AAAAJ&engine=google_scholar_author&hl=en'}] (None). Association of diabetes severity with cognitive function in US adults: a cross-sectional analysis of the AI-READI multicentre cohort. KM Um, BJ Kim, GS Ying - BMJ open, 2026 - bmjopen.bmj.com."
     },
     {
-      "title": "BioSync: Transformer-Based Cross-Modal Fusion for a Multimodal Physiological Digital Biomarker",
-      "authors": [
-        {
-          "name": "Mohammadabadi, S.M.S.",
-          "link": "https://scholar.google.com/citations?user=tkhCR5IAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "tkhCR5IAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=tkhCR5IAAAAJ&engine=google_scholar_author&hl=en"
-        }
-      ],
-      "year": 2026,
-      "source": "SMS Mohammadabadi - arXiv preprint arXiv:2609.04504, 2026 - arxiv.org",
-      "link": "https://arxiv.org/abs/2609.04504",
-      "citation": "[{'name': 'Mohammadabadi, S.M.S.', 'link': 'https://scholar.google.com/citations?user=tkhCR5IAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'tkhCR5IAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=tkhCR5IAAAAJ&engine=google_scholar_author&hl=en'}] (None). BioSync: Transformer-Based Cross-Modal Fusion for a Multimodal Physiological Digital Biomarker. SMS Mohammadabadi - arXiv preprint arXiv:2609.04504, 2026 - arxiv.org."
-    },
-    {
-      "title": "Automated Assessment of Optical Coherence Tomography Angiography Image Quality using the AI-READI Dataset",
-      "authors": [
-        {
-          "name": "Chen, M.D.J.S."
-        },
-        {
-          "name": "Wedekind, D.P.L.E.",
-          "link": "https://scholar.google.com/citations?user=fsXJ8RkAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "fsXJ8RkAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=fsXJ8RkAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Legala, B.S.A."
-        }
-      ],
-      "year": 2026,
-      "source": "MDJS Chen, DPLE Wedekind, BSA Legala… - Ophthalmology …, 2026 - Elsevier",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2666914526002733",
-      "citation": "[{'name': 'Chen, M.D.J.S.'}, {'name': 'Wedekind, D.P.L.E.', 'link': 'https://scholar.google.com/citations?user=fsXJ8RkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'fsXJ8RkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=fsXJ8RkAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Legala, B.S.A.'}] (None). Automated Assessment of Optical Coherence Tomography Angiography Image Quality using the AI-READI Dataset. MDJS Chen, DPLE Wedekind, BSA Legala… - Ophthalmology …, 2026 - Elsevier."
-    },
-    {
       "title": "Quantification of Proinsulin in Human Plasma by Proteolysis-Aided Peptide Immunoaffinity-Liquid Chromatography-Tandem Mass Spectrometry",
       "authors": [
         {
@@ -1151,45 +1232,6 @@
       "source": "SK Shijo, E Goonatilleke, L Barahona-Carrillo… - Clinical …, 2026 - academic.oup.com",
       "link": "https://academic.oup.com/clinchem/advance-article-abstract/doi/10.1093/clinchem/hvag105/8767602",
       "citation": "[{'name': 'Shijo, S.K.'}, {'name': 'Goonatilleke, E.'}, {'name': 'Barahona-Carrillo, L.'}] (None). Quantification of Proinsulin in Human Plasma by Proteolysis-Aided Peptide Immunoaffinity-Liquid Chromatography-Tandem Mass Spectrometry. SK Shijo, E Goonatilleke, L Barahona-Carrillo… - Clinical …, 2026 - academic.oup.com."
-    },
-    {
-      "title": "Represent, Then Generate: Multimodal-Conditioned Time-Series Generation under Irregular Missingness",
-      "authors": [
-        {
-          "name": "Zhang, H.",
-          "link": "https://scholar.google.com/citations?user=YN3tHZ4AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "YN3tHZ4AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=YN3tHZ4AAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Guo, J.",
-          "link": "https://scholar.google.com/citations?user=nC_o0pMAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "nC_o0pMAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=nC_o0pMAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Huang, Y.C.",
-          "link": "https://scholar.google.com/citations?user=1u3Kvh8AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "1u3Kvh8AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=1u3Kvh8AAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Konz, N.",
-          "link": "https://scholar.google.com/citations?user=a9rXidMAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "a9rXidMAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=a9rXidMAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Chen, T.",
-          "link": "https://scholar.google.com/citations?user=LE3ctn0AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "LE3ctn0AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=LE3ctn0AAAAJ&engine=google_scholar_author&hl=en"
-        }
-      ],
-      "year": 2026,
-      "source": "H Zhang, J Guo, YC Huang, N Konz, T Chen - arXiv preprint arXiv …, 2026 - arxiv.org",
-      "link": "https://arxiv.org/abs/2608.12592",
-      "citation": "[{'name': 'Zhang, H.', 'link': 'https://scholar.google.com/citations?user=YN3tHZ4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'YN3tHZ4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=YN3tHZ4AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Guo, J.', 'link': 'https://scholar.google.com/citations?user=nC_o0pMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'nC_o0pMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=nC_o0pMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Huang, Y.C.', 'link': 'https://scholar.google.com/citations?user=1u3Kvh8AAAAJ&hl=en&num=20&oi=sra', 'author_id': '1u3Kvh8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=1u3Kvh8AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Konz, N.', 'link': 'https://scholar.google.com/citations?user=a9rXidMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'a9rXidMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=a9rXidMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Chen, T.', 'link': 'https://scholar.google.com/citations?user=LE3ctn0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'LE3ctn0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=LE3ctn0AAAAJ&engine=google_scholar_author&hl=en'}] (None). Represent, Then Generate: Multimodal-Conditioned Time-Series Generation under Irregular Missingness. H Zhang, J Guo, YC Huang, N Konz, T Chen - arXiv preprint arXiv …, 2026 - arxiv.org."
     },
     {
       "title": "Personal Care Utility: Health as Everyday Infrastructure",
@@ -1223,6 +1265,18 @@
       "source": "M Abbasian, E Khatibi, SA Farahani, N Nagesh… - arXiv preprint arXiv …, 2026 - arxiv.org",
       "link": "https://arxiv.org/abs/2606.14145",
       "citation": "[{'name': 'Abbasian, M.', 'link': 'https://scholar.google.com/citations?user=7HJYevUAAAAJ&hl=en&num=20&oi=sra', 'author_id': '7HJYevUAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=7HJYevUAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Khatibi, E.', 'link': 'https://scholar.google.com/citations?user=vri6KE4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'vri6KE4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=vri6KE4AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Farahani, S.A.', 'link': 'https://scholar.google.com/citations?user=qHdF2UMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'qHdF2UMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=qHdF2UMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Nagesh, N.', 'link': 'https://scholar.google.com/citations?user=xZ1eBWgAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'xZ1eBWgAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=xZ1eBWgAAAAJ&engine=google_scholar_author&hl=en'}] (None). Personal Care Utility: Health as Everyday Infrastructure. M Abbasian, E Khatibi, SA Farahani, N Nagesh… - arXiv preprint arXiv …, 2026 - arxiv.org."
+    },
+    {
+      "title": "CGM‐Derived Glycaemic Persistence Index Integrates Glucose Magnitude and Duration",
+      "authors": [
+        {
+          "name": "Zhang, R."
+        }
+      ],
+      "year": 2026,
+      "source": "R Zhang - Diabetes, Obesity and Metabolism, 2026 - Wiley Online Library",
+      "link": "https://dom-pubs.onlinelibrary.wiley.com/doi/abs/10.1111/dom.71627",
+      "citation": "[{'name': 'Zhang, R.'}] (None). CGM‐Derived Glycaemic Persistence Index Integrates Glucose Magnitude and Duration. R Zhang - Diabetes, Obesity and Metabolism, 2026 - Wiley Online Library."
     },
     {
       "title": "Report for NSF Workshop on Algorithm-Hardware Co-design for Medical Applications",
@@ -1303,10 +1357,52 @@
       "citation": "[{'name': 'Li, C.', 'link': 'https://scholar.google.com/citations?user=BFxNMooAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'BFxNMooAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=BFxNMooAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Wan, C.', 'link': 'https://scholar.google.com/citations?user=-6P5hV8AAAAJ&hl=en&num=20&oi=sra', 'author_id': '-6P5hV8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=-6P5hV8AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lux, L.', 'link': 'https://scholar.google.com/citations?user=5OIAaZcAAAAJ&hl=en&num=20&oi=sra', 'author_id': '5OIAaZcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=5OIAaZcAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Berger, A.', 'link': 'https://scholar.google.com/citations?user=-DTXAScAAAAJ&hl=en&num=20&oi=sra', 'author_id': '-DTXAScAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=-DTXAScAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Rosen, R.B.', 'link': 'https://scholar.google.com/citations?user=GufHgtQAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'GufHgtQAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=GufHgtQAAAAJ&engine=google_scholar_author&hl=en'}] (None). Synthetic Vasculature and Pathology Enhance Vision-Language Model Reasoning. C Li, C Wan, L Lux, A Berger, RB Rosen… - arXiv preprint arXiv …, 2025 - arxiv.org."
     },
     {
+      "title": "Represent, Then Generate: Multimodal-Conditioned Time-Series Generation under Irregular Missingness",
+      "authors": [
+        {
+          "name": "Zhang, H.",
+          "link": "https://scholar.google.com/citations?user=YN3tHZ4AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "YN3tHZ4AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=YN3tHZ4AAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Guo, J.",
+          "link": "https://scholar.google.com/citations?user=nC_o0pMAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "nC_o0pMAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=nC_o0pMAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Huang, Y.C.",
+          "link": "https://scholar.google.com/citations?user=1u3Kvh8AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "1u3Kvh8AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=1u3Kvh8AAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Konz, N.",
+          "link": "https://scholar.google.com/citations?user=a9rXidMAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "a9rXidMAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=a9rXidMAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Chen, T.",
+          "link": "https://scholar.google.com/citations?user=LE3ctn0AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "LE3ctn0AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=LE3ctn0AAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "H Zhang, J Guo, YC Huang, N Konz, T Chen - arXiv preprint arXiv …, 2026 - arxiv.org",
+      "link": "https://arxiv.org/abs/2608.12592",
+      "citation": "[{'name': 'Zhang, H.', 'link': 'https://scholar.google.com/citations?user=YN3tHZ4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'YN3tHZ4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=YN3tHZ4AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Guo, J.', 'link': 'https://scholar.google.com/citations?user=nC_o0pMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'nC_o0pMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=nC_o0pMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Huang, Y.C.', 'link': 'https://scholar.google.com/citations?user=1u3Kvh8AAAAJ&hl=en&num=20&oi=sra', 'author_id': '1u3Kvh8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=1u3Kvh8AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Konz, N.', 'link': 'https://scholar.google.com/citations?user=a9rXidMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'a9rXidMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=a9rXidMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Chen, T.', 'link': 'https://scholar.google.com/citations?user=LE3ctn0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'LE3ctn0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=LE3ctn0AAAAJ&engine=google_scholar_author&hl=en'}] (None). Represent, Then Generate: Multimodal-Conditioned Time-Series Generation under Irregular Missingness. H Zhang, J Guo, YC Huang, N Konz, T Chen - arXiv preprint arXiv …, 2026 - arxiv.org."
+    },
+    {
       "title": "LLM-Powered Personalized Glycemic Assessment in Type 2 Diabetes with Wearable Sensor Data",
       "authors": [
         {
-          "name": "Gao, Y."
+          "name": "Gao, Y.",
+          "link": "https://scholar.google.com/citations?user=jYrcHicAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "jYrcHicAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=jYrcHicAAAAJ&engine=google_scholar_author&hl=en"
         },
         {
           "name": "Gong, Y.",
@@ -1327,7 +1423,40 @@
       "year": 2026,
       "source": "Y Gao, Y Gong, Y Shi, Y Guo - arXiv preprint arXiv:2606.12699, 2026 - arxiv.org",
       "link": "https://arxiv.org/abs/2606.12699",
-      "citation": "[{'name': 'Gao, Y.'}, {'name': 'Gong, Y.', 'link': 'https://scholar.google.com/citations?user=o3BGIEMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'o3BGIEMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=o3BGIEMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Shi, Y.'}, {'name': 'Guo, Y.', 'link': 'https://scholar.google.com/citations?user=FK_8hMkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'FK_8hMkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=FK_8hMkAAAAJ&engine=google_scholar_author&hl=en'}] (None). LLM-Powered Personalized Glycemic Assessment in Type 2 Diabetes with Wearable Sensor Data. Y Gao, Y Gong, Y Shi, Y Guo - arXiv preprint arXiv:2606.12699, 2026 - arxiv.org."
+      "citation": "[{'name': 'Gao, Y.', 'link': 'https://scholar.google.com/citations?user=jYrcHicAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'jYrcHicAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=jYrcHicAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Gong, Y.', 'link': 'https://scholar.google.com/citations?user=o3BGIEMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'o3BGIEMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=o3BGIEMAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Shi, Y.'}, {'name': 'Guo, Y.', 'link': 'https://scholar.google.com/citations?user=FK_8hMkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'FK_8hMkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=FK_8hMkAAAAJ&engine=google_scholar_author&hl=en'}] (None). LLM-Powered Personalized Glycemic Assessment in Type 2 Diabetes with Wearable Sensor Data. Y Gao, Y Gong, Y Shi, Y Guo - arXiv preprint arXiv:2606.12699, 2026 - arxiv.org."
+    },
+    {
+      "title": "Scaling laws are not universal for glucose foundation models",
+      "authors": [
+        {
+          "name": "Luo, J.",
+          "link": "https://scholar.google.com/citations?user=csSHTp4AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "csSHTp4AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=csSHTp4AAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Zhi, X.",
+          "link": "https://scholar.google.com/citations?user=hlPG9LwAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "hlPG9LwAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=hlPG9LwAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Han, R."
+        },
+        {
+          "name": "Kumbara, A.",
+          "link": "https://scholar.google.com/citations?user=1ShdDIsAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "1ShdDIsAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=1ShdDIsAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Iyer, A.K."
+        }
+      ],
+      "year": 2026,
+      "source": "J Luo, X Zhi, R Han, A Kumbara, AK Iyer… - arXiv preprint arXiv …, 2026 - arxiv.org",
+      "link": "https://arxiv.org/abs/2612.16153",
+      "citation": "[{'name': 'Luo, J.', 'link': 'https://scholar.google.com/citations?user=csSHTp4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'csSHTp4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=csSHTp4AAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Zhi, X.', 'link': 'https://scholar.google.com/citations?user=hlPG9LwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'hlPG9LwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=hlPG9LwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Han, R.'}, {'name': 'Kumbara, A.', 'link': 'https://scholar.google.com/citations?user=1ShdDIsAAAAJ&hl=en&num=20&oi=sra', 'author_id': '1ShdDIsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=1ShdDIsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Iyer, A.K.'}] (None). Scaling laws are not universal for glucose foundation models. J Luo, X Zhi, R Han, A Kumbara, AK Iyer… - arXiv preprint arXiv …, 2026 - arxiv.org."
     },
     {
       "title": "A Multimodal Type 2 Diabetes Registry on DHIS2: A Design and Feasibility Study with the AI-READI Dataset",
@@ -1354,6 +1483,114 @@
       "citation": "[{'name': 'Purkayastha, S.', 'link': 'https://scholar.google.com/citations?user=OtgAleoAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'OtgAleoAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=OtgAleoAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Perumbilly, A.N.'}, {'name': 'Yin, Z.', 'link': 'https://scholar.google.com/citations?user=O9mN2twAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'O9mN2twAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=O9mN2twAAAAJ&engine=google_scholar_author&hl=en'}] (None). A Multimodal Type 2 Diabetes Registry on DHIS2: A Design and Feasibility Study with the AI-READI Dataset. S Purkayastha, AN Perumbilly, Z Yin… - arXiv preprint arXiv …, 2026 - arxiv.org."
     },
     {
+      "title": "A Metadata-Driven ETL and Mapping Model for a Multimodal Diabetes Registry in DHIS2",
+      "authors": [
+        {
+          "name": "Perumbilly, A.N."
+        },
+        {
+          "name": "Yin, Z.",
+          "link": "https://scholar.google.com/citations?user=O9mN2twAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "O9mN2twAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=O9mN2twAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Bucher, S.L.",
+          "link": "https://scholar.google.com/citations?user=KFrJGa4AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "KFrJGa4AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=KFrJGa4AAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "AN Perumbilly, Z Yin, SL Bucher… - … on Biomedical and …, 2026 - openreview.net",
+      "link": "https://openreview.net/forum?id=7axKy7u73N",
+      "citation": "[{'name': 'Perumbilly, A.N.'}, {'name': 'Yin, Z.', 'link': 'https://scholar.google.com/citations?user=O9mN2twAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'O9mN2twAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=O9mN2twAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Bucher, S.L.', 'link': 'https://scholar.google.com/citations?user=KFrJGa4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'KFrJGa4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=KFrJGa4AAAAJ&engine=google_scholar_author&hl=en'}] (None). A Metadata-Driven ETL and Mapping Model for a Multimodal Diabetes Registry in DHIS2. AN Perumbilly, Z Yin, SL Bucher… - … on Biomedical and …, 2026 - openreview.net."
+    },
+    {
+      "title": "Cross-Device Field-of-View Scale Differences in Clinical OCT Angiography: Phantom Calibration and Large-Scale Clinical Validation",
+      "authors": [
+        {
+          "name": "Zhang, Y."
+        },
+        {
+          "name": "Gong, Z.",
+          "link": "https://scholar.google.com/citations?user=TQ8R7vEAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "TQ8R7vEAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=TQ8R7vEAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Le, V.H.",
+          "link": "https://scholar.google.com/citations?user=M--NROkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "M--NROkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=M--NROkAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Kumar, B.S.",
+          "link": "https://scholar.google.com/citations?user=ajUI1qwAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "ajUI1qwAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ajUI1qwAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "Y Zhang, Z Gong, VH Le, BS Kumar… - … Vision Science and …, 2026 - tvst.arvojournals.org",
+      "link": "https://tvst.arvojournals.org/view/journals/tvst/15/12/article-p7.xml",
+      "citation": "[{'name': 'Zhang, Y.'}, {'name': 'Gong, Z.', 'link': 'https://scholar.google.com/citations?user=TQ8R7vEAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'TQ8R7vEAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=TQ8R7vEAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Le, V.H.', 'link': 'https://scholar.google.com/citations?user=M--NROkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'M--NROkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=M--NROkAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Kumar, B.S.', 'link': 'https://scholar.google.com/citations?user=ajUI1qwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ajUI1qwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ajUI1qwAAAAJ&engine=google_scholar_author&hl=en'}] (None). Cross-Device Field-of-View Scale Differences in Clinical OCT Angiography: Phantom Calibration and Large-Scale Clinical Validation. Y Zhang, Z Gong, VH Le, BS Kumar… - … Vision Science and …, 2026 - tvst.arvojournals.org."
+    },
+    {
+      "title": "Multimodal Data for Foundational AI—Challenges and Opportunities",
+      "authors": [
+        {
+          "name": "Tasso, V."
+        },
+        {
+          "name": "Hallak, J.A.",
+          "link": "https://scholar.google.com/citations?user=JB6imCQAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "JB6imCQAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=JB6imCQAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Hribar, M.R.",
+          "link": "https://scholar.google.com/citations?user=GgTeKfMAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "GgTeKfMAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=GgTeKfMAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "V Tasso, JA Hallak, MR Hribar… - JAMA …, 2026 - jamanetwork.com",
+      "link": "https://jamanetwork.com/journals/jamaophthalmology/article-abstract/2857858",
+      "citation": "[{'name': 'Tasso, V.'}, {'name': 'Hallak, J.A.', 'link': 'https://scholar.google.com/citations?user=JB6imCQAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'JB6imCQAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=JB6imCQAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Hribar, M.R.', 'link': 'https://scholar.google.com/citations?user=GgTeKfMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'GgTeKfMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=GgTeKfMAAAAJ&engine=google_scholar_author&hl=en'}] (None). Multimodal Data for Foundational AI—Challenges and Opportunities. V Tasso, JA Hallak, MR Hribar… - JAMA …, 2026 - jamanetwork.com."
+    },
+    {
+      "title": "Deep Learning of Fluorescence Lifetime Imaging Ophthalmoscopy for Type 2 Diabetes Classification",
+      "authors": [
+        {
+          "name": "Kwon, S.J."
+        },
+        {
+          "name": "Lee, C.S.",
+          "link": "https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "Ds-OxHwAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Lee, A.Y.",
+          "link": "https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "E84LrtYAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Zhang, L.",
+          "link": "https://scholar.google.com/citations?user=mcYl3S4AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "mcYl3S4AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=mcYl3S4AAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "SJ Kwon, CS Lee, AY Lee, L Zhang - Ophthalmology Science, 2026 - Elsevier",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2666914526004598",
+      "citation": "[{'name': 'Kwon, S.J.'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Zhang, L.', 'link': 'https://scholar.google.com/citations?user=mcYl3S4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'mcYl3S4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=mcYl3S4AAAAJ&engine=google_scholar_author&hl=en'}] (None). Deep Learning of Fluorescence Lifetime Imaging Ophthalmoscopy for Type 2 Diabetes Classification. SJ Kwon, CS Lee, AY Lee, L Zhang - Ophthalmology Science, 2026 - Elsevier."
+    },
+    {
       "title": "Fr\\'echet regression of multivariate distributions with nonparanormal transport",
       "authors": [
         {
@@ -1373,6 +1610,30 @@
       "source": "J Park, I Gaynanova - arXiv preprint arXiv:2603.07014, 2026 - arxiv.org",
       "link": "https://arxiv.org/abs/2603.07014",
       "citation": "[{'name': 'Park, J.', 'link': 'https://scholar.google.com/citations?user=oTGPhyYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'oTGPhyYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=oTGPhyYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Gaynanova, I.', 'link': 'https://scholar.google.com/citations?user=Jx4XlxcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Jx4XlxcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Jx4XlxcAAAAJ&engine=google_scholar_author&hl=en'}] (None). Fr\\'echet regression of multivariate distributions with nonparanormal transport. J Park, I Gaynanova - arXiv preprint arXiv:2603.07014, 2026 - arxiv.org."
+    },
+    {
+      "title": "AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation",
+      "authors": [
+        {
+          "name": "Zhang, Y."
+        },
+        {
+          "name": "Zhou, R.",
+          "link": "https://scholar.google.com/citations?user=pFuTnoIAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "pFuTnoIAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=pFuTnoIAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Chen, Q.",
+          "link": "https://scholar.google.com/citations?user=FSLotiMAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "FSLotiMAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=FSLotiMAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "Y Zhang, R Zhou, Q Chen - arXiv preprint arXiv:2611.40119, 2026 - arxiv.org",
+      "link": "https://arxiv.org/abs/2611.40119",
+      "citation": "[{'name': 'Zhang, Y.'}, {'name': 'Zhou, R.', 'link': 'https://scholar.google.com/citations?user=pFuTnoIAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'pFuTnoIAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=pFuTnoIAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Chen, Q.', 'link': 'https://scholar.google.com/citations?user=FSLotiMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'FSLotiMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=FSLotiMAAAAJ&engine=google_scholar_author&hl=en'}] (None). AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation. Y Zhang, R Zhou, Q Chen - arXiv preprint arXiv:2611.40119, 2026 - arxiv.org."
     },
     {
       "title": "The Retinal-Glycemic Link: Using Retinal Imaging to Explore Glycemic Variability",
@@ -1441,6 +1702,27 @@
       "citation": "[{'name': 'Jovanova, M.', 'link': 'https://scholar.google.com/citations?user=hBpMRpgAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'hBpMRpgAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=hBpMRpgAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Bruegger, V.', 'link': 'https://scholar.google.com/citations?user=McQGnxYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'McQGnxYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=McQGnxYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Švihrová, R.', 'link': 'https://scholar.google.com/citations?user=GIO4zBwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'GIO4zBwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=GIO4zBwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Fuchs, M.', 'link': 'https://scholar.google.com/citations?user=gcFHJiAAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'gcFHJiAAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=gcFHJiAAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Jin, Q.', 'link': 'https://scholar.google.com/citations?user=rbpG6x8AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'rbpG6x8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=rbpG6x8AAAAJ&engine=google_scholar_author&hl=en'}] (None). Digital biomarkers for insulin resistance screening in daily life. M Jovanova, V Bruegger, R Švihrová, M Fuchs, Q Jin… - medRxiv, 2026 - medrxiv.org."
     },
     {
+      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+      "authors": [
+        {
+          "name": "Aderinko, H."
+        },
+        {
+          "name": "Ojetola, A."
+        },
+        {
+          "name": "Ahmed, S.",
+          "link": "https://scholar.google.com/citations?user=0WiJN4cAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "0WiJN4cAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=0WiJN4cAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "H Aderinko, A Ojetola, S Ahmed - arXiv preprint arXiv:2612.31608, 2026 - arxiv.org",
+      "link": "https://arxiv.org/abs/2612.31608",
+      "citation": "[{'name': 'Aderinko, H.'}, {'name': 'Ojetola, A.'}, {'name': 'Ahmed, S.', 'link': 'https://scholar.google.com/citations?user=0WiJN4cAAAAJ&hl=en&num=20&oi=sra', 'author_id': '0WiJN4cAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=0WiJN4cAAAAJ&engine=google_scholar_author&hl=en'}] (None). Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review. H Aderinko, A Ojetola, S Ahmed - arXiv preprint arXiv:2612.31608, 2026 - arxiv.org."
+    },
+    {
       "title": "Continuous Glucose Monitoring Reveals Glycemic Patterns Associated with End-Organ Alterations in Early Dysglycemia",
       "authors": [
         {
@@ -1474,67 +1756,106 @@
       "citation": "[{'name': 'Chen, B.'}, {'name': 'Alexopoulos, A.S.'}, {'name': 'Lau, W.T.', 'link': 'https://scholar.google.com/citations?user=3Qp4VdAAAAAJ&hl=en&num=20&oi=sra', 'author_id': '3Qp4VdAAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=3Qp4VdAAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Thakoor, K.A.', 'link': 'https://scholar.google.com/citations?user=rNOfIgQAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'rNOfIgQAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=rNOfIgQAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}] (None). Continuous Glucose Monitoring Reveals Glycemic Patterns Associated with End-Organ Alterations in Early Dysglycemia. B Chen, AS Alexopoulos, WT Lau, KA Thakoor, CS Lee… - medRxiv, 2026 - medrxiv.org."
     },
     {
-      "title": "Cross-Device Field-of-View Scale Differences in Clinical OCT Angiography: Phantom Calibration and Large-Scale Clinical Validation",
+      "title": "ECG foundation model embeddings identify elevated natriuretic peptide levels in type 2 diabetes",
       "authors": [
         {
-          "name": "Zhang, Y."
+          "name": "Widmann, S.",
+          "link": "https://scholar.google.com/citations?user=OhgxfLUAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "OhgxfLUAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=OhgxfLUAAAAJ&engine=google_scholar_author&hl=en"
         },
         {
-          "name": "Gong, Z.",
-          "link": "https://scholar.google.com/citations?user=TQ8R7vEAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "TQ8R7vEAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=TQ8R7vEAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Idowu, K.",
+          "link": "https://scholar.google.com/citations?user=86wguVsAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "86wguVsAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=86wguVsAAAAJ&engine=google_scholar_author&hl=en"
         },
         {
-          "name": "Le, V.H."
-        },
-        {
-          "name": "Kumar, B.S.",
-          "link": "https://scholar.google.com/citations?user=ajUI1qwAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "ajUI1qwAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ajUI1qwAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Shi, Y."
-        },
-        {
-          "name": "Wang, S.",
-          "link": "https://scholar.google.com/citations?user=ghq5TQcAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "ghq5TQcAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ghq5TQcAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Olaleye, E."
         }
       ],
       "year": 2026,
-      "source": "Y Zhang, Z Gong, VH Le, BS Kumar, Y Shi, S Wang… - Medrxiv, 2026 - europepmc.org",
-      "link": "https://europepmc.org/articles/pmc13622727?pdf=render",
-      "citation": "[{'name': 'Zhang, Y.'}, {'name': 'Gong, Z.', 'link': 'https://scholar.google.com/citations?user=TQ8R7vEAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'TQ8R7vEAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=TQ8R7vEAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Le, V.H.'}, {'name': 'Kumar, B.S.', 'link': 'https://scholar.google.com/citations?user=ajUI1qwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ajUI1qwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ajUI1qwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Shi, Y.'}, {'name': 'Wang, S.', 'link': 'https://scholar.google.com/citations?user=ghq5TQcAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ghq5TQcAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ghq5TQcAAAAJ&engine=google_scholar_author&hl=en'}] (None). Cross-Device Field-of-View Scale Differences in Clinical OCT Angiography: Phantom Calibration and Large-Scale Clinical Validation. Y Zhang, Z Gong, VH Le, BS Kumar, Y Shi, S Wang… - Medrxiv, 2026 - europepmc.org."
+      "source": "S Widmann, K Idowu, E Olaleye - medRxiv, 2026 - medrxiv.org",
+      "link": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370559.abstract",
+      "citation": "[{'name': 'Widmann, S.', 'link': 'https://scholar.google.com/citations?user=OhgxfLUAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'OhgxfLUAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=OhgxfLUAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Idowu, K.', 'link': 'https://scholar.google.com/citations?user=86wguVsAAAAJ&hl=en&num=20&oi=sra', 'author_id': '86wguVsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=86wguVsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Olaleye, E.'}] (None). ECG foundation model embeddings identify elevated natriuretic peptide levels in type 2 diabetes. S Widmann, K Idowu, E Olaleye - medRxiv, 2026 - medrxiv.org."
     },
     {
-      "title": "The Advent of Big Data and Machine Learning in Ophthalmology: The 2026 Cogan Lecture",
+      "title": "Personalized Glycemic Insight Generation From Wearable Sensors Using Retrieval-Augmented Large Language Model",
       "authors": [
         {
-          "name": "Song, S.",
-          "link": "https://scholar.google.com/citations?user=JaTEm6oAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "JaTEm6oAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=JaTEm6oAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Islam, M.R.",
+          "link": "https://scholar.google.com/citations?user=nJDV6noAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "nJDV6noAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=nJDV6noAAAAJ&engine=google_scholar_author&hl=en"
         },
         {
-          "name": "Lee, A.Y.",
-          "link": "https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "E84LrtYAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Hasan, M.S.",
+          "link": "https://scholar.google.com/citations?user=FIqA40IAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "FIqA40IAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=FIqA40IAAAAJ&engine=google_scholar_author&hl=en"
         },
         {
-          "name": "Lee, C.S.",
-          "link": "https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "Ds-OxHwAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Hoque, T.",
+          "link": "https://scholar.google.com/citations?user=8zYSTPoAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "8zYSTPoAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=8zYSTPoAAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
       "year": 2026,
-      "source": "S Song, AY Lee, CS Lee - Investigative Ophthalmology & …, 2026 - jov.arvojournals.org",
-      "link": "https://jov.arvojournals.org/article.aspx?articleid=2818777",
-      "citation": "[{'name': 'Song, S.', 'link': 'https://scholar.google.com/citations?user=JaTEm6oAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'JaTEm6oAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=JaTEm6oAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}] (None). The Advent of Big Data and Machine Learning in Ophthalmology: The 2026 Cogan Lecture. S Song, AY Lee, CS Lee - Investigative Ophthalmology & …, 2026 - jov.arvojournals.org."
+      "source": "MR Islam, MS Hasan, T Hoque… - … and Sensors (BATS), 2026 - ieeexplore.ieee.org",
+      "link": "https://ieeexplore.ieee.org/abstract/document/11802676/",
+      "citation": "[{'name': 'Islam, M.R.', 'link': 'https://scholar.google.com/citations?user=nJDV6noAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'nJDV6noAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=nJDV6noAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Hasan, M.S.', 'link': 'https://scholar.google.com/citations?user=FIqA40IAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'FIqA40IAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=FIqA40IAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Hoque, T.', 'link': 'https://scholar.google.com/citations?user=8zYSTPoAAAAJ&hl=en&num=20&oi=sra', 'author_id': '8zYSTPoAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=8zYSTPoAAAAJ&engine=google_scholar_author&hl=en'}] (None). Personalized Glycemic Insight Generation From Wearable Sensors Using Retrieval-Augmented Large Language Model. MR Islam, MS Hasan, T Hoque… - … and Sensors (BATS), 2026 - ieeexplore.ieee.org."
+    },
+    {
+      "title": "Transducin: an open-source pipeline recovering SNOMED-CT coded measurements from the undocumented Optopol. OPT and Zeiss Cirrus private-tag formats as …",
+      "authors": [
+        {
+          "name": "Jaurrieta-Hinojos, J.N.",
+          "link": "https://scholar.google.com/citations?user=MoYsGVsAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "MoYsGVsAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=MoYsGVsAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Palomares-Ordóñez, J.L."
+        }
+      ],
+      "year": 2026,
+      "source": "JN Jaurrieta-Hinojos, JL Palomares-Ordóñez… - Journal of Imaging …, 2026 - Springer",
+      "link": "https://link.springer.com/article/10.1007/s10278-026-02515-9",
+      "citation": "[{'name': 'Jaurrieta-Hinojos, J.N.', 'link': 'https://scholar.google.com/citations?user=MoYsGVsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'MoYsGVsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=MoYsGVsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Palomares-Ordóñez, J.L.'}] (None). Transducin: an open-source pipeline recovering SNOMED-CT coded measurements from the undocumented Optopol. OPT and Zeiss Cirrus private-tag formats as …. JN Jaurrieta-Hinojos, JL Palomares-Ordóñez… - Journal of Imaging …, 2026 - Springer."
+    },
+    {
+      "title": "Sleep duration and the color of evening light at home: multispectral sensing in 1,512 adults across the type 2 diabetes spectrum",
+      "authors": [
+        {
+          "name": "Park, W."
+        },
+        {
+          "name": "Park, D.",
+          "link": "https://scholar.google.com/citations?user=8MKWiw8AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "8MKWiw8AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=8MKWiw8AAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "W Park, D Park - medRxiv, 2026 - medrxiv.org",
+      "link": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371296.abstract",
+      "citation": "[{'name': 'Park, W.'}, {'name': 'Park, D.', 'link': 'https://scholar.google.com/citations?user=8MKWiw8AAAAJ&hl=en&num=20&oi=sra', 'author_id': '8MKWiw8AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=8MKWiw8AAAAJ&engine=google_scholar_author&hl=en'}] (None). Sleep duration and the color of evening light at home: multispectral sensing in 1,512 adults across the type 2 diabetes spectrum. W Park, D Park - medRxiv, 2026 - medrxiv.org."
+    },
+    {
+      "title": "Interpretable Machine Learning Approach for Identifying Characteristic Type 1 and Type 2 Diabetes Blood Sugar Patterns Through Continuous Glucose Monitor Data",
+      "authors": [
+        {
+          "name": "Raza, F.",
+          "link": "https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "awCTVNkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "F Raza - Machine Learning for Health 2026, 2026 - openreview.net",
+      "link": "https://openreview.net/forum?id=Rk7JFTMyIQ",
+      "citation": "[{'name': 'Raza, F.', 'link': 'https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'awCTVNkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Interpretable Machine Learning Approach for Identifying Characteristic Type 1 and Type 2 Diabetes Blood Sugar Patterns Through Continuous Glucose Monitor Data. F Raza - Machine Learning for Health 2026, 2026 - openreview.net."
     },
     {
       "title": "Cross-sectional design and protocol for Artificial Intelligence Ready and Equitable Atlas",
@@ -1561,19 +1882,31 @@
       "citation": "[{'name': 'Owsley, C.', 'link': 'https://scholar.google.com/citations?user=jnEH-6gAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'jnEH-6gAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=jnEH-6gAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Matthies, D.S.'}, {'name': 'McGwin, G.', 'link': 'https://scholar.google.com/citations?user=xU0L9eMAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'xU0L9eMAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=xU0L9eMAAAAJ&engine=google_scholar_author&hl=en'}] (None). Cross-sectional design and protocol for Artificial Intelligence Ready and Equitable Atlas. C Owsley, DS Matthies, G McGwin - BMJ, 2025 - escholarship.org."
     },
     {
-      "title": "Principles for Precision Exposomics",
+      "title": "The Advent of Big Data and Machine Learning in Ophthalmology: The 2026 Cogan Lecture",
       "authors": [
         {
-          "name": "Isaac, S.K.",
-          "link": "https://scholar.google.com/citations?user=z6srWlAAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "z6srWlAAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=z6srWlAAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Song, S.",
+          "link": "https://scholar.google.com/citations?user=JaTEm6oAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "JaTEm6oAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=JaTEm6oAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Lee, A.Y.",
+          "link": "https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "E84LrtYAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Lee, C.S.",
+          "link": "https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "Ds-OxHwAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
       "year": 2026,
-      "source": "SK Isaac - 2026 - search.proquest.com",
-      "link": "https://search.proquest.com/openview/78bc638944be8237015340ca3e544444/1?pq-origsite=gscholar&cbl=18750&diss=y",
-      "citation": "[{'name': 'Isaac, S.K.', 'link': 'https://scholar.google.com/citations?user=z6srWlAAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'z6srWlAAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=z6srWlAAAAAJ&engine=google_scholar_author&hl=en'}] (None). Principles for Precision Exposomics. SK Isaac - 2026 - search.proquest.com."
+      "source": "S Song, AY Lee, CS Lee - Investigative Ophthalmology & …, 2026 - iovs.arvojournals.org",
+      "link": "https://iovs.arvojournals.org/view/journals/iovs/67/12/article-p72.xml",
+      "citation": "[{'name': 'Song, S.', 'link': 'https://scholar.google.com/citations?user=JaTEm6oAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'JaTEm6oAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=JaTEm6oAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}] (None). The Advent of Big Data and Machine Learning in Ophthalmology: The 2026 Cogan Lecture. S Song, AY Lee, CS Lee - Investigative Ophthalmology & …, 2026 - iovs.arvojournals.org."
     },
     {
       "title": "Precision Medicine in Diabetes Using Continuous Glucose Monitoring",
@@ -1591,6 +1924,21 @@
       "citation": "[{'name': 'Healey, E.', 'link': 'https://scholar.google.com/citations?user=-pkb8XIAAAAJ&hl=en&num=20&oi=sra', 'author_id': '-pkb8XIAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=-pkb8XIAAAAJ&engine=google_scholar_author&hl=en'}] (None). Precision Medicine in Diabetes Using Continuous Glucose Monitoring. E Healey - 2025 - dspace.mit.edu."
     },
     {
+      "title": "Principles for Precision Exposomics",
+      "authors": [
+        {
+          "name": "Isaac, S.K.",
+          "link": "https://scholar.google.com/citations?user=z6srWlAAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "z6srWlAAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=z6srWlAAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "SK Isaac - 2026 - search.proquest.com",
+      "link": "https://search.proquest.com/openview/78bc638944be8237015340ca3e544444/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "citation": "[{'name': 'Isaac, S.K.', 'link': 'https://scholar.google.com/citations?user=z6srWlAAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'z6srWlAAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=z6srWlAAAAAJ&engine=google_scholar_author&hl=en'}] (None). Principles for Precision Exposomics. SK Isaac - 2026 - search.proquest.com."
+    },
+    {
       "title": "Glucose Dispersion Is Associated With Contrast Sensitivity Beyond Average Glycemia",
       "authors": [
         {
@@ -1601,24 +1949,6 @@
       "source": "R Zhang - medRxiv, 2026 - medrxiv.org",
       "link": "https://www.medrxiv.org/content/10.64898/2026.09.08.26362509.abstract",
       "citation": "[{'name': 'Zhang, R.'}] (None). Glucose Dispersion Is Associated With Contrast Sensitivity Beyond Average Glycemia. R Zhang - medRxiv, 2026 - medrxiv.org."
-    },
-    {
-      "title": "Transducin: an open-source pipeline recovering SNOMED-CT coded measurements from the undocumented Optopol. OPT and Zeiss Cirrus private-tag formats as …",
-      "authors": [
-        {
-          "name": "Jaurrieta Hinojos, J.N.",
-          "link": "https://scholar.google.com/citations?user=MoYsGVsAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "MoYsGVsAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=MoYsGVsAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Palomares Ordoñez, J.L."
-        }
-      ],
-      "year": 2026,
-      "source": "JN Jaurrieta Hinojos, JL Palomares Ordoñez… - medRxiv, 2026 - medrxiv.org",
-      "link": "https://www.medrxiv.org/content/10.64898/2026.07.14.26357256.abstract",
-      "citation": "[{'name': 'Jaurrieta Hinojos, J.N.', 'link': 'https://scholar.google.com/citations?user=MoYsGVsAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'MoYsGVsAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=MoYsGVsAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Palomares Ordoñez, J.L.'}] (None). Transducin: an open-source pipeline recovering SNOMED-CT coded measurements from the undocumented Optopol. OPT and Zeiss Cirrus private-tag formats as …. JN Jaurrieta Hinojos, JL Palomares Ordoñez… - medRxiv, 2026 - medrxiv.org."
     },
     {
       "title": "Diurnal Glycemic Redistribution in Obesity Despite Matched Mean Glucose",
@@ -1660,34 +1990,19 @@
       "citation": "[{'name': 'Chopra, R.', 'link': 'https://scholar.google.com/citations?user=hVcDh3UAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'hVcDh3UAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=hVcDh3UAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Guzman, A.'}, {'name': 'Uotila, J.'}, {'name': 'Bartolovich, J.'}, {'name': 'Liu, J.'}] (None). Datasheet for the IDHea Primary Care Screening Dataset: A Real-World Ocular Imaging Resource for Research. R Chopra, A Guzman, J Uotila, J Bartolovich, J Liu… - medRxiv, 2025 - medrxiv.org."
     },
     {
-      "title": "Deep Learning of Fluorescence Lifetime Imaging Ophthalmoscopy for Type 2 Diabetes Classification.",
+      "title": "Greater Glucose Dispersion Is Associated With Lower Mesopic and Photopic Contrast Sensitivity Beyond Average Glycemia",
       "authors": [
         {
-          "name": "Kwon, S."
-        },
-        {
-          "name": "Lee, C.S.",
-          "link": "https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "Ds-OxHwAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Lee, A.Y.",
-          "link": "https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "E84LrtYAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
-        },
-        {
-          "name": "Zhang, L.",
-          "link": "https://scholar.google.com/citations?user=mcYl3S4AAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "mcYl3S4AAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=mcYl3S4AAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Zhang, R.",
+          "link": "https://scholar.google.com/citations?user=UowWcR0AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "UowWcR0AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=UowWcR0AAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
       "year": 2026,
-      "source": "S Kwon, CS Lee, AY Lee, L Zhang - Medrxiv: the Preprint Server for …, 2026 - europepmc.org",
-      "link": "https://europepmc.org/article/med/42620082",
-      "citation": "[{'name': 'Kwon, S.'}, {'name': 'Lee, C.S.', 'link': 'https://scholar.google.com/citations?user=Ds-OxHwAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'Ds-OxHwAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=Ds-OxHwAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Zhang, L.', 'link': 'https://scholar.google.com/citations?user=mcYl3S4AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'mcYl3S4AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=mcYl3S4AAAAJ&engine=google_scholar_author&hl=en'}] (None). Deep Learning of Fluorescence Lifetime Imaging Ophthalmoscopy for Type 2 Diabetes Classification.. S Kwon, CS Lee, AY Lee, L Zhang - Medrxiv: the Preprint Server for …, 2026 - europepmc.org."
+      "source": "R Zhang - Investigative Ophthalmology & Visual Science, 2026 - iovs.arvojournals.org",
+      "link": "https://iovs.arvojournals.org/view/journals/iovs/67/14/article-p40.xml",
+      "citation": "[{'name': 'Zhang, R.', 'link': 'https://scholar.google.com/citations?user=UowWcR0AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'UowWcR0AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=UowWcR0AAAAJ&engine=google_scholar_author&hl=en'}] (None). Greater Glucose Dispersion Is Associated With Lower Mesopic and Photopic Contrast Sensitivity Beyond Average Glycemia. R Zhang - Investigative Ophthalmology & Visual Science, 2026 - iovs.arvojournals.org."
     },
     {
       "title": "Predicting Type 2 Diabetes Mellitus Using Fundus Eye Scans: A Deep Learning Approach",
@@ -1726,19 +2041,31 @@
       "citation": "[{'name': 'Stamoulos, T.'}] (None). Leveraging AI/ML for Diabetes Management using CGM data. T Stamoulos - 2026 - repository.ihu.gr."
     },
     {
-      "title": "Interpretable Machine Learning Approach for Identifying Characteristic Type 1 and Type 2 Diabetes Blood Sugar Patterns Through Continuous Glucose Monitor Data",
+      "title": "Benchmarking and Personalizing Time-Series Foundation Models for Continuous Glucose Forecasting",
       "authors": [
         {
-          "name": "Raza, F.",
-          "link": "https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra",
-          "author_id": "awCTVNkAAAAJ",
-          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en"
+          "name": "Arteaga, S.A.",
+          "link": "https://scholar.google.com/citations?user=vvYn1DoAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "vvYn1DoAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=vvYn1DoAAAAJ&engine=google_scholar_author&hl=en"
+        },
+        {
+          "name": "Bhatia, T."
+        },
+        {
+          "name": "Nayebi, R."
+        },
+        {
+          "name": "Snyder, M.P.",
+          "link": "https://scholar.google.com/citations?user=YZYne64AAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "YZYne64AAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=YZYne64AAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
       "year": 2026,
-      "source": "F Raza - Machine Learning for Health 2026 - openreview.net",
-      "link": "https://openreview.net/forum?id=Rk7JFTMyIQ",
-      "citation": "[{'name': 'Raza, F.', 'link': 'https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'awCTVNkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Interpretable Machine Learning Approach for Identifying Characteristic Type 1 and Type 2 Diabetes Blood Sugar Patterns Through Continuous Glucose Monitor Data. F Raza - Machine Learning for Health 2026 - openreview.net."
+      "source": "SA Arteaga, T Bhatia, R Nayebi, MP Snyder… - Machine Learning for … - openreview.net",
+      "link": "https://openreview.net/forum?id=xHOQYOU1jY",
+      "citation": "[{'name': 'Arteaga, S.A.', 'link': 'https://scholar.google.com/citations?user=vvYn1DoAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'vvYn1DoAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=vvYn1DoAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Bhatia, T.'}, {'name': 'Nayebi, R.'}, {'name': 'Snyder, M.P.', 'link': 'https://scholar.google.com/citations?user=YZYne64AAAAJ&hl=en&num=20&oi=sra', 'author_id': 'YZYne64AAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=YZYne64AAAAJ&engine=google_scholar_author&hl=en'}] (None). Benchmarking and Personalizing Time-Series Foundation Models for Continuous Glucose Forecasting. SA Arteaga, T Bhatia, R Nayebi, MP Snyder… - Machine Learning for … - openreview.net."
     },
     {
       "title": "Feature Space Translation Framework for Cross-Device Alignment and Derivation of Clinically Relevant Retinal Biomarkers from Foundation Model Embeddings",
@@ -1778,9 +2105,9 @@
         }
       ],
       "year": 2026,
-      "source": "R Zhang - 2026 - assets-eu.researchsquare.com",
-      "link": "https://assets-eu.researchsquare.com/files/rs-11575483/v1_covered_e37619a3-6ddb-40bb-a73b-06c447759fcb.pdf",
-      "citation": "[{'name': 'Zhang, R.'}] (None). AI-derived OCT features track inter-eye contrast-sensitivity differences. R Zhang - 2026 - assets-eu.researchsquare.com."
+      "source": "R Zhang - 2026 - researchsquare.com",
+      "link": "https://www.researchsquare.com/article/rs-11575483/latest",
+      "citation": "[{'name': 'Zhang, R.'}] (None). AI-derived OCT features track inter-eye contrast-sensitivity differences. R Zhang - 2026 - researchsquare.com."
     },
     {
       "title": "A Measurement Framework for Magnitude–Extent Indices",
@@ -1822,6 +2149,66 @@
       "citation": "[{'name': 'Soni, R.', 'link': 'https://scholar.google.com/citations?user=ndGDFckAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'ndGDFckAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=ndGDFckAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Gao, L.', 'link': 'https://scholar.google.com/citations?user=hHqaacIAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'hHqaacIAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=hHqaacIAAAAJ&engine=google_scholar_author&hl=en'}, {'name': 'Sheng, V.S.', 'link': 'https://scholar.google.com/citations?user=0epc43IAAAAJ&hl=en&num=20&oi=sra', 'author_id': '0epc43IAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=0epc43IAAAAJ&engine=google_scholar_author&hl=en'}] (None). From Prediction to Understanding: Model-Based Causal Analysis Reveals Phenotypic Heterogeneity in Prediabetes. R Soni, L Gao, VS Sheng - Available at SSRN 7292588 - papers.ssrn.com."
     },
     {
+      "title": "Do Deep Glucose Forecasters Need More Data Than Trees? Learning Curves on 25 CGM Datasets",
+      "authors": [
+        {
+          "name": "Raza, F.",
+          "link": "https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "awCTVNkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net",
+      "link": "https://openreview.net/forum?id=b8OyQduhmF",
+      "citation": "[{'name': 'Raza, F.', 'link': 'https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'awCTVNkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Do Deep Glucose Forecasters Need More Data Than Trees? Learning Curves on 25 CGM Datasets. F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net."
+    },
+    {
+      "title": "Small Next-Day Glucose Associations of Garmin-Estimated Sleep and Activity in AI-READI",
+      "authors": [
+        {
+          "name": "Raza, F.",
+          "link": "https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "awCTVNkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net",
+      "link": "https://openreview.net/forum?id=z5ftnRnmU0",
+      "citation": "[{'name': 'Raza, F.', 'link': 'https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'awCTVNkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Small Next-Day Glucose Associations of Garmin-Estimated Sleep and Activity in AI-READI. F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net."
+    },
+    {
+      "title": "Dataset Confounding and Cross-Fold Scoring Bias in Pooled CGM Classification",
+      "authors": [
+        {
+          "name": "Raza, F.",
+          "link": "https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "awCTVNkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net",
+      "link": "https://openreview.net/forum?id=nFq0vb5L9S",
+      "citation": "[{'name': 'Raza, F.', 'link': 'https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'awCTVNkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Dataset Confounding and Cross-Fold Scoring Bias in Pooled CGM Classification. F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net."
+    },
+    {
+      "title": "Interpretable CGM Classification of Diabetes Type Across Datasets with Cohort Confounding",
+      "authors": [
+        {
+          "name": "Raza, F.",
+          "link": "https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra",
+          "author_id": "awCTVNkAAAAJ",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en"
+        }
+      ],
+      "year": 2026,
+      "source": "F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net",
+      "link": "https://openreview.net/forum?id=tN0dOE7tG8",
+      "citation": "[{'name': 'Raza, F.', 'link': 'https://scholar.google.com/citations?user=awCTVNkAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'awCTVNkAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=awCTVNkAAAAJ&engine=google_scholar_author&hl=en'}] (None). Interpretable CGM Classification of Diabetes Type Across Datasets with Cohort Confounding. F Raza - IEEE-EMBS International Conference on Biomedical … - openreview.net."
+    },
+    {
       "title": "AI-READI: A Multimodal Data Set for Diabetic Eye Research",
       "authors": [
         {
@@ -1831,10 +2218,11 @@
           "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en"
         }
       ],
-      "year": 2025,
+      "year": 2026,
       "source": "AY Lee - retinalphysician.com",
       "link": "https://www.retinalphysician.com/issues/2025/june/ai-readi-a-multimodal-data-set-for-diabetic-eye-research/",
       "citation": "[{'name': 'Lee, A.Y.', 'link': 'https://scholar.google.com/citations?user=E84LrtYAAAAJ&hl=en&num=20&oi=sra', 'author_id': 'E84LrtYAAAAJ', 'serpapi_scholar_link': 'https://serpapi.com/search.json?author_id=E84LrtYAAAAJ&engine=google_scholar_author&hl=en'}] (None). AI-READI: A Multimodal Data Set for Diabetic Eye Research. AY Lee - retinalphysician.com."
     }
   ]
+
 }

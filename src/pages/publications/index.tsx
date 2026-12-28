@@ -404,7 +404,7 @@ const PublicationsPage: React.FC<{ pageContent: string }> = ({
                                 {(Array.isArray(pub.authors)
                                   ? pub.authors.map((a) => a.name).join(', ')
                                   : pub.authors) || '—'}
-                                {'. '}
+                                {' '}
                                 {pub.year ?? '—'}
                                 . <span className='italic'>{pub.title}</span>.{' '}
                                 {pub.source?.split('-').pop()?.trim()}.{' '}
