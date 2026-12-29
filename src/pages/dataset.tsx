@@ -1,5 +1,14 @@
 import { SkipNavContent, SkipNavLink } from '@chakra-ui/skip-nav';
 
+import { TbClipboardHeart, TbDna2, TbEye, TbStack2, TbWind } from 'react-icons/tb';
+
+const stats = [
+  { icon: TbEye, value: '61 Million', label: 'Retinal Image Frames' },
+  { icon: TbDna2, value: '24 Billion', label: 'Genomic Variant Calls' },
+  { icon: TbWind, value: '765 Million', label: 'Environmental Readings' },
+  { icon: TbClipboardHeart, value: '44.8 Million', label: 'Health Record Data Points' },
+];
+
 import Layout from '@/components/layout/Layout';
 import ButtonLink from '@/components/links/ButtonLink';
 import Seo from '@/components/Seo';
@@ -17,7 +26,7 @@ const Dataset: React.FC = () => {
         <main>
           <SkipNavContent />
 
-          <section className='w-full px-4 py-8 font-primary sm:px-8'>
+          <section className='w-full px-4 py-16 font-primary sm:px-8'>
             <div className='mx-auto max-w-screen-2xl py-2 xl:pr-96'>
               <h1 className='relative pb-4 text-4xl font-black sm:text-5xl'>
                 About
@@ -41,18 +50,62 @@ const Dataset: React.FC = () => {
             </div>
           </section>
 
+          <section className='w-full px-4 pb-16 pt-4 sm:px-8'>
+            <div className='mx-auto max-w-screen-2xl'>
+              <div>
+                <h2 className='mb-8 text-center text-3xl font-bold tracking-tight sm:text-4xl'>
+                  Dataset at a glance
+                </h2>
+                <p className='text-lg text-center text-slate-600 xl:w-11/12'>
+                  Data were collected from a single cohort spanning the spectrum of type 2
+                  diabetes.These include nine categories, such as retinal imaging,
+                  whole-genome sequencing, electronic health records, electrocardiograms,
+                  and cognitive assessments, with participants monitored using continuous
+                  glucose monitors, wearable devices, and home environmental sensors.
+                </p>
+                <div className='mt-10 flex flex-col items-center text-center'>
+                  <TbStack2 className='text-4xl text-sky-600 sm:text-6xl lg:text-7xl' />
+                  <p className='mt-3 text-2xl font-bold sm:text-3xl'>9 Categories</p>
+                  <p className='mt-1 text-base text-slate-600 sm:text-lg'>Including</p>
+                </div>
+                 <div className='mx-auto mt-8 flex w-full max-w-5xl flex-wrap justify-center gap-y-10'>
+                  {stats.map(({ icon: Icon, value, label }) => (
+                    <div key={label} className='flex w-1/2 flex-col items-center px-2 text-center lg:w-1/4'>
+                      <Icon className='text-4xl text-sky-600 sm:text-6xl lg:text-7xl' />
+                      <p className='mt-3 text-2xl font-bold sm:text-3xl'>{value}</p>
+                      <p className='mt-1 text-base leading-tight text-slate-600 sm:text-lg'>
+                        {label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section className='bg-slate-50 pb-16 py-16'>
+            <div className='px-4 sm:px-8'>
+              <div className='m-2 mx-auto max-w-screen-xl rounded-lg p-4 text-center'>
+                <h1 className='mb-2 text-3xl font-bold tracking-tight sm:text-4xl'>
+                  Dataset attributes
+                </h1>
+              </div>
+              <Viz />
+            </div>
+          </section>
+
           <section className='w-full px-4 py-16 sm:px-8'>
             <div className='mx-auto max-w-screen-2xl'>
               <div className='mb-6 '>
-                <h2 className='mb-2 text-3xl font-bold tracking-tight sm:text-4xl'>
+                <h2 className='mb-8 text-center text-3xl font-bold tracking-tight sm:text-4xl'>
                   Explore the data further
                 </h2>
-                <p className='text-lg text-slate-600'>
+                <p className='text-lg text-center text-slate-600'>
                   See where each AI-READI measurement comes from, from wearable sensors
                   to clinical data. All data shown is synthetic and is provided for illustrative purposes only.
                 </p>
 
-                <p className='mt-2 text-lg text-slate-600'>
+                <p className='mt-2 text-lg text-center text-slate-600'>
                   Explore the full visualization at{' '}
                   <a
                     href='https://phenome.aireadi.org/'
@@ -85,17 +138,6 @@ const Dataset: React.FC = () => {
                   </a>
                   .
                 </p>
-            </div>
-          </section>
-
-          <section className='bg-slate-50 pb-16 pt-4'>
-            <div className='px-4 sm:px-8'>
-              <div className='m-2 mx-auto max-w-screen-xl rounded-lg p-4 text-center'>
-                <h1 className='mb-2 text-3xl font-bold tracking-tight sm:text-4xl'>
-                  Dataset snapshot
-                </h1>
-              </div>
-              <Viz />
             </div>
           </section>
 
