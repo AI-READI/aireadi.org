@@ -77,7 +77,7 @@ const EthicsModule: React.FC<ModuleMembersPageProps> = ({ TeamMembers }) => (
               </h1>
               <p className='mb-6 text-lg text-gray-700 sm:mb-4'>
                 We have established a{' '}
-                <PrimaryLink href='https://doi.org/10.5281/zenodo.10642459'>
+                <PrimaryLink href='https://doi.org/10.5281/zenodo.17555036'>
                   new data usage license
                 </PrimaryLink>{' '}
                 for the AI-READI dataset. The license terms were specifically
