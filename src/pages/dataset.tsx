@@ -15,7 +15,7 @@ import Viz from '@/components/Viz';
 const stats = [
   { icon: TbEye, value: '61 Million', label: 'Retinal Image Frames' },
   { icon: TbDna2, value: '24 Billion', label: 'Genomic Variant Calls' },
-  { icon: TbClipboardHeart, value: '44.8 Million', label: 'Health Record Data Points' },
+  { icon: TbClipboardHeart, value: '44.8 Million', label: 'Electronic Health Record Data Points' },
   { icon: TbWind, value: '765 Million', label: 'Environmental Readings' },
 ];
 
