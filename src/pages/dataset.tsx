@@ -1,19 +1,35 @@
 import { SkipNavContent, SkipNavLink } from '@chakra-ui/skip-nav';
-
-import { TbClipboardHeart, TbDna2, TbEye, TbStack2, TbWind } from 'react-icons/tb';
-
-const stats = [
-  { icon: TbEye, value: '61 Million', label: 'Retinal Image Frames' },
-  { icon: TbDna2, value: '24 Billion', label: 'Genomic Variant Calls' },
-  { icon: TbWind, value: '765 Million', label: 'Environmental Readings' },
-  { icon: TbClipboardHeart, value: '44.8 Million', label: 'Health Record Data Points' },
-];
+import {
+  TbClipboardHeart,
+  TbDna2,
+  TbEye,
+  TbWind,
+} from 'react-icons/tb';
 
 import Layout from '@/components/layout/Layout';
 import ButtonLink from '@/components/links/ButtonLink';
 import Seo from '@/components/Seo';
 import Viz from '@/components/Viz';
 
+
+const stats = [
+  { icon: TbEye, value: '61 Million', label: 'Retinal Image Frames' },
+  { icon: TbDna2, value: '24 Billion', label: 'Genomic Variant Calls' },
+  { icon: TbClipboardHeart, value: '44.8 Million', label: 'Health Record Data Points' },
+  { icon: TbWind, value: '765 Million', label: 'Environmental Readings' },
+];
+
+const categories = [
+  { name: 'Retinal imaging', hasStat: true },
+  { name: 'Whole-genome sequencing', hasStat: true },
+  { name: 'Longitudinal electronic health records', hasStat: true },
+  { name: 'Home environmental exposures and air quality', hasStat: true },
+  { name: 'Indoor light exposure and circadian rhythms', hasStat: false },
+  { name: 'Electrocardiograms and cardiovascular health', hasStat: false },
+  { name: 'Cognitive function and clinical phenotyping', hasStat: false },
+  { name: 'Continuous glucose monitoring', hasStat: false },
+  { name: 'Wearable sensor data, physical activity, and sleep', hasStat: false },
+];
 
 const Dataset: React.FC = () => {
   return (
@@ -50,34 +66,52 @@ const Dataset: React.FC = () => {
             </div>
           </section>
 
-          <section className='w-full px-4 pb-16 pt-4 sm:px-8'>
+          <section className='w-full px-4 py-16 sm:px-8'>
             <div className='mx-auto max-w-screen-2xl'>
-              <div>
-                <h2 className='mb-8 text-center text-3xl font-bold tracking-tight sm:text-4xl'>
-                  Dataset at a glance
-                </h2>
-                <p className='text-lg text-center text-slate-600 xl:w-11/12'>
-                  Data were collected from a single cohort spanning the spectrum of type 2
-                  diabetes.These include nine categories, such as retinal imaging,
-                  whole-genome sequencing, electronic health records, electrocardiograms,
-                  and cognitive assessments, with participants monitored using continuous
-                  glucose monitors, wearable devices, and home environmental sensors.
-                </p>
-                <div className='mt-10 flex flex-col items-center text-center'>
-                  <TbStack2 className='text-4xl text-sky-600 sm:text-6xl lg:text-7xl' />
-                  <p className='mt-3 text-2xl font-bold sm:text-3xl'>9 Categories</p>
-                  <p className='mt-1 text-base text-slate-600 sm:text-lg'>Including</p>
+              <h2 className='mb-4 text-center text-3xl font-bold tracking-tight sm:text-4xl'>
+                Dataset at a glance
+              </h2>
+              <p className='mx-auto max-w-4xl text-center text-lg text-slate-600'>
+                Data were collected from a single cohort spanning the spectrum of type 2
+                diabetes.
+              </p>
+
+              <div className='mx-auto mt-10 flex max-w-6xl flex-col items-center justify-center gap-10 md:flex-row md:items-stretch md:gap-8 lg:gap-24 xl:gap-40'>
+                <div>
+                  <p className='mb-3 text-center text-2xl font-bold md:text-left'>
+                    {categories.length} Data Categories
+                  </p>
+                  <ul className='flex flex-wrap justify-center gap-2 md:block md:space-y-1.5'>
+                    {categories.map(({ name, hasStat }) => (
+                      <li
+                        key={name}
+                        className={`w-fit rounded px-3 py-1 text-sm md:text-base lg:text-lg ${
+                          hasStat
+                            ? 'bg-sky-50 font-medium text-sky-700'
+                            : 'bg-slate-50 text-slate-600'
+                        }`}
+                      >
+                        {name}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                 <div className='mx-auto mt-8 flex w-full max-w-5xl flex-wrap justify-center gap-y-10'>
-                  {stats.map(({ icon: Icon, value, label }) => (
-                    <div key={label} className='flex w-1/2 flex-col items-center px-2 text-center lg:w-1/4'>
-                      <Icon className='text-4xl text-sky-600 sm:text-6xl lg:text-7xl' />
-                      <p className='mt-3 text-2xl font-bold sm:text-3xl'>{value}</p>
-                      <p className='mt-1 text-base leading-tight text-slate-600 sm:text-lg'>
-                        {label}
-                      </p>
-                    </div>
-                  ))}
+
+                <div className='flex flex-col'>
+                  <p className='mb-3 text-center text-2xl font-bold'>
+                    Highlights from the Data
+                  </p>
+                  <div className='grid flex-1 grid-cols-2 content-center gap-x-8 gap-y-10'>
+                    {stats.map(({ icon: Icon, value, label }) => (
+                      <div key={label} className='flex flex-col items-center text-center'>
+                        <Icon className='text-4xl text-sky-600 sm:text-5xl lg:text-6xl' />
+                        <p className='mt-2 text-xl font-bold sm:text-2xl'>{value}</p>
+                        <p className='mt-1 text-sm leading-tight text-slate-600 sm:text-base'>
+                          {label}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
